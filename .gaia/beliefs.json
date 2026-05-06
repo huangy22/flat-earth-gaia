@@ -1,0 +1,559 @@
+{
+  "beliefs": [
+    {
+      "belief": 0.7450772496058565,
+      "knowledge_id": "github:flat_earth::__conjunction_result_7a0bfce5",
+      "label": "__conjunction_result_7a0bfce5"
+    },
+    {
+      "belief": 0.9999991443756775,
+      "knowledge_id": "github:flat_earth::__equivalence_result_07c7e695",
+      "label": "__equivalence_result_07c7e695"
+    },
+    {
+      "belief": 0.9836098898430802,
+      "knowledge_id": "github:flat_earth::__equivalence_result_0e0d89c6",
+      "label": "__equivalence_result_0e0d89c6"
+    },
+    {
+      "belief": 0.9833592282008644,
+      "knowledge_id": "github:flat_earth::__equivalence_result_0e2bcfd0",
+      "label": "__equivalence_result_0e2bcfd0"
+    },
+    {
+      "belief": 0.9833474247355357,
+      "knowledge_id": "github:flat_earth::__equivalence_result_11f1c35d",
+      "label": "__equivalence_result_11f1c35d"
+    },
+    {
+      "belief": 0.999999211659383,
+      "knowledge_id": "github:flat_earth::__equivalence_result_15a93387",
+      "label": "__equivalence_result_15a93387"
+    },
+    {
+      "belief": 0.9999995481402479,
+      "knowledge_id": "github:flat_earth::__equivalence_result_393bc0da",
+      "label": "__equivalence_result_393bc0da"
+    },
+    {
+      "belief": 0.9999992148709589,
+      "knowledge_id": "github:flat_earth::__equivalence_result_3a4bc899",
+      "label": "__equivalence_result_3a4bc899"
+    },
+    {
+      "belief": 0.9999982227598726,
+      "knowledge_id": "github:flat_earth::__equivalence_result_3c0fdf87",
+      "label": "__equivalence_result_3c0fdf87"
+    },
+    {
+      "belief": 0.9999995184286535,
+      "knowledge_id": "github:flat_earth::__equivalence_result_4726555c",
+      "label": "__equivalence_result_4726555c"
+    },
+    {
+      "belief": 0.9568178616937221,
+      "knowledge_id": "github:flat_earth::__equivalence_result_5ce45c8c",
+      "label": "__equivalence_result_5ce45c8c"
+    },
+    {
+      "belief": 0.9999995184286535,
+      "knowledge_id": "github:flat_earth::__equivalence_result_638d5293",
+      "label": "__equivalence_result_638d5293"
+    },
+    {
+      "belief": 0.9836098898430802,
+      "knowledge_id": "github:flat_earth::__equivalence_result_6c0c2247",
+      "label": "__equivalence_result_6c0c2247"
+    },
+    {
+      "belief": 0.9999985691906645,
+      "knowledge_id": "github:flat_earth::__equivalence_result_6d73ba7f",
+      "label": "__equivalence_result_6d73ba7f"
+    },
+    {
+      "belief": 0.9196946035025908,
+      "knowledge_id": "github:flat_earth::__equivalence_result_7ec6b6b9",
+      "label": "__equivalence_result_7ec6b6b9"
+    },
+    {
+      "belief": 0.9655083427160198,
+      "knowledge_id": "github:flat_earth::__equivalence_result_ba567d36",
+      "label": "__equivalence_result_ba567d36"
+    },
+    {
+      "belief": 0.9192333348015403,
+      "knowledge_id": "github:flat_earth::__equivalence_result_d4c920d9",
+      "label": "__equivalence_result_d4c920d9"
+    },
+    {
+      "belief": 0.9719311120928203,
+      "knowledge_id": "github:flat_earth::__equivalence_result_de64daff",
+      "label": "__equivalence_result_de64daff"
+    },
+    {
+      "belief": 0.9999994691782844,
+      "knowledge_id": "github:flat_earth::__equivalence_result_e3603f47",
+      "label": "__equivalence_result_e3603f47"
+    },
+    {
+      "belief": 0.9999989520921833,
+      "knowledge_id": "github:flat_earth::_anon_000",
+      "label": null
+    },
+    {
+      "belief": 0.9999989520921833,
+      "knowledge_id": "github:flat_earth::_anon_001",
+      "label": null
+    },
+    {
+      "belief": 0.9999989363514221,
+      "knowledge_id": "github:flat_earth::_anon_002",
+      "label": null
+    },
+    {
+      "belief": 0.9999985169063227,
+      "knowledge_id": "github:flat_earth::_anon_003",
+      "label": null
+    },
+    {
+      "belief": 0.9999989701900315,
+      "knowledge_id": "github:flat_earth::_anon_004",
+      "label": null
+    },
+    {
+      "belief": 0.9999989672608905,
+      "knowledge_id": "github:flat_earth::_anon_005",
+      "label": null
+    },
+    {
+      "belief": 0.9999989660327089,
+      "knowledge_id": "github:flat_earth::_anon_006",
+      "label": null
+    },
+    {
+      "belief": 0.999998961019269,
+      "knowledge_id": "github:flat_earth::_anon_007",
+      "label": null
+    },
+    {
+      "belief": 0.9999989702964129,
+      "knowledge_id": "github:flat_earth::_anon_008",
+      "label": null
+    },
+    {
+      "belief": 0.889489538398478,
+      "knowledge_id": "github:flat_earth::all_claims_debunked",
+      "label": "all_claims_debunked"
+    },
+    {
+      "belief": 0.9104359655350706,
+      "knowledge_id": "github:flat_earth::alt_curvature_hidden",
+      "label": "alt_curvature_hidden"
+    },
+    {
+      "belief": 0.8265063062228108,
+      "knowledge_id": "github:flat_earth::alt_eclipse",
+      "label": "alt_eclipse"
+    },
+    {
+      "belief": 0.9621806842972968,
+      "knowledge_id": "github:flat_earth::alt_eratosthenes",
+      "label": "alt_eratosthenes"
+    },
+    {
+      "belief": 0.9067094278695053,
+      "knowledge_id": "github:flat_earth::alt_gps_towers",
+      "label": "alt_gps_towers"
+    },
+    {
+      "belief": 0.9476504492530815,
+      "knowledge_id": "github:flat_earth::alt_horizon_flat",
+      "label": "alt_horizon_flat"
+    },
+    {
+      "belief": 0.7381882526716633,
+      "knowledge_id": "github:flat_earth::alt_ice_wall",
+      "label": "alt_ice_wall"
+    },
+    {
+      "belief": 0.8312600936551002,
+      "knowledge_id": "github:flat_earth::alt_photos_cgi",
+      "label": "alt_photos_cgi"
+    },
+    {
+      "belief": 0.9628692002972827,
+      "knowledge_id": "github:flat_earth::alt_ships_perspective",
+      "label": "alt_ships_perspective"
+    },
+    {
+      "belief": 0.9476504492530815,
+      "knowledge_id": "github:flat_earth::alt_water_flat",
+      "label": "alt_water_flat"
+    },
+    {
+      "belief": 0.8075983606517586,
+      "knowledge_id": "github:flat_earth::antarctica_science",
+      "label": "antarctica_science"
+    },
+    {
+      "belief": 0.983592884235925,
+      "knowledge_id": "github:flat_earth::conspiracy_impossible",
+      "label": "conspiracy_impossible"
+    },
+    {
+      "belief": 0.9665841145978094,
+      "knowledge_id": "github:flat_earth::curvature_science",
+      "label": "curvature_science"
+    },
+    {
+      "belief": 4.351220176168834e-05,
+      "knowledge_id": "github:flat_earth::earth_is_flat",
+      "label": "earth_is_flat"
+    },
+    {
+      "belief": 0.9999970825211631,
+      "knowledge_id": "github:flat_earth::earth_is_sphere",
+      "label": "earth_is_sphere"
+    },
+    {
+      "belief": 0.9954360265787888,
+      "knowledge_id": "github:flat_earth::eratosthenes_confirms_sphere",
+      "label": "eratosthenes_confirms_sphere"
+    },
+    {
+      "belief": 0.9804249706388227,
+      "knowledge_id": "github:flat_earth::flat_horizon_science",
+      "label": "flat_horizon_science"
+    },
+    {
+      "belief": 0.9930657415162385,
+      "knowledge_id": "github:flat_earth::gps_science",
+      "label": "gps_science"
+    },
+    {
+      "belief": 0.9871182134909865,
+      "knowledge_id": "github:flat_earth::lunar_eclipse_science",
+      "label": "lunar_eclipse_science"
+    },
+    {
+      "belief": 0.9997309395346412,
+      "knowledge_id": "github:flat_earth::obs_24h_sun",
+      "label": "obs_24h_sun"
+    },
+    {
+      "belief": 0.8071538982892605,
+      "knowledge_id": "github:flat_earth::obs_antarctica_restricted",
+      "label": "obs_antarctica_restricted"
+    },
+    {
+      "belief": 0.9997309395346412,
+      "knowledge_id": "github:flat_earth::obs_circumnavigation_air",
+      "label": "obs_circumnavigation_air"
+    },
+    {
+      "belief": 0.9997309395346412,
+      "knowledge_id": "github:flat_earth::obs_circumnavigation_sea",
+      "label": "obs_circumnavigation_sea"
+    },
+    {
+      "belief": 0.9991766341700146,
+      "knowledge_id": "github:flat_earth::obs_circumnavigation_south",
+      "label": "obs_circumnavigation_south"
+    },
+    {
+      "belief": 0.9954589627939525,
+      "knowledge_id": "github:flat_earth::obs_eratosthenes",
+      "label": "obs_eratosthenes"
+    },
+    {
+      "belief": 0.9804246268485094,
+      "knowledge_id": "github:flat_earth::obs_flat_horizon",
+      "label": "obs_flat_horizon"
+    },
+    {
+      "belief": 0.993070595539027,
+      "knowledge_id": "github:flat_earth::obs_gps",
+      "label": "obs_gps"
+    },
+    {
+      "belief": 0.9871135517014021,
+      "knowledge_id": "github:flat_earth::obs_lunar_eclipse",
+      "label": "obs_lunar_eclipse"
+    },
+    {
+      "belief": 0.9922533260200933,
+      "knowledge_id": "github:flat_earth::obs_millions_involved",
+      "label": "obs_millions_involved"
+    },
+    {
+      "belief": 0.9665672504301137,
+      "knowledge_id": "github:flat_earth::obs_no_visible_curvature",
+      "label": "obs_no_visible_curvature"
+    },
+    {
+      "belief": 0.9961712914014558,
+      "knowledge_id": "github:flat_earth::obs_ships_disappear",
+      "label": "obs_ships_disappear"
+    },
+    {
+      "belief": 0.9927906649844932,
+      "knowledge_id": "github:flat_earth::obs_space_photos",
+      "label": "obs_space_photos"
+    },
+    {
+      "belief": 0.9997309395346412,
+      "knowledge_id": "github:flat_earth::obs_stars_north",
+      "label": "obs_stars_north"
+    },
+    {
+      "belief": 0.9997309395346412,
+      "knowledge_id": "github:flat_earth::obs_stars_south",
+      "label": "obs_stars_south"
+    },
+    {
+      "belief": 0.9997309395346412,
+      "knowledge_id": "github:flat_earth::obs_timezones",
+      "label": "obs_timezones"
+    },
+    {
+      "belief": 0.9804246268485094,
+      "knowledge_id": "github:flat_earth::obs_water_level",
+      "label": "obs_water_level"
+    },
+    {
+      "belief": 0.9961526644503094,
+      "knowledge_id": "github:flat_earth::ships_science",
+      "label": "ships_science"
+    },
+    {
+      "belief": 0.9928029499312844,
+      "knowledge_id": "github:flat_earth::space_photos_science",
+      "label": "space_photos_science"
+    },
+    {
+      "belief": 0.9999784400463183,
+      "knowledge_id": "github:flat_earth::sphere_xor_flat",
+      "label": "sphere_xor_flat"
+    },
+    {
+      "belief": 0.9804249706388227,
+      "knowledge_id": "github:flat_earth::water_level_science",
+      "label": "water_level_science"
+    }
+  ],
+  "diagnostics": {
+    "belief_history": {
+      "github:flat_earth::__conjunction_result_7a0bfce5": [
+        0.7450772496058565
+      ],
+      "github:flat_earth::__equivalence_result_07c7e695": [
+        0.9999991443756775
+      ],
+      "github:flat_earth::__equivalence_result_0e0d89c6": [
+        0.9836098898430802
+      ],
+      "github:flat_earth::__equivalence_result_0e2bcfd0": [
+        0.9833592282008644
+      ],
+      "github:flat_earth::__equivalence_result_11f1c35d": [
+        0.9833474247355357
+      ],
+      "github:flat_earth::__equivalence_result_15a93387": [
+        0.999999211659383
+      ],
+      "github:flat_earth::__equivalence_result_393bc0da": [
+        0.9999995481402479
+      ],
+      "github:flat_earth::__equivalence_result_3a4bc899": [
+        0.9999992148709589
+      ],
+      "github:flat_earth::__equivalence_result_3c0fdf87": [
+        0.9999982227598726
+      ],
+      "github:flat_earth::__equivalence_result_4726555c": [
+        0.9999995184286535
+      ],
+      "github:flat_earth::__equivalence_result_5ce45c8c": [
+        0.9568178616937221
+      ],
+      "github:flat_earth::__equivalence_result_638d5293": [
+        0.9999995184286535
+      ],
+      "github:flat_earth::__equivalence_result_6c0c2247": [
+        0.9836098898430802
+      ],
+      "github:flat_earth::__equivalence_result_6d73ba7f": [
+        0.9999985691906645
+      ],
+      "github:flat_earth::__equivalence_result_7ec6b6b9": [
+        0.9196946035025908
+      ],
+      "github:flat_earth::__equivalence_result_ba567d36": [
+        0.9655083427160198
+      ],
+      "github:flat_earth::__equivalence_result_d4c920d9": [
+        0.9192333348015403
+      ],
+      "github:flat_earth::__equivalence_result_de64daff": [
+        0.9719311120928203
+      ],
+      "github:flat_earth::__equivalence_result_e3603f47": [
+        0.9999994691782844
+      ],
+      "github:flat_earth::_anon_000": [
+        0.9999989520921833
+      ],
+      "github:flat_earth::_anon_001": [
+        0.9999989520921833
+      ],
+      "github:flat_earth::_anon_002": [
+        0.9999989363514221
+      ],
+      "github:flat_earth::_anon_003": [
+        0.9999985169063227
+      ],
+      "github:flat_earth::_anon_004": [
+        0.9999989701900315
+      ],
+      "github:flat_earth::_anon_005": [
+        0.9999989672608905
+      ],
+      "github:flat_earth::_anon_006": [
+        0.9999989660327089
+      ],
+      "github:flat_earth::_anon_007": [
+        0.999998961019269
+      ],
+      "github:flat_earth::_anon_008": [
+        0.9999989702964129
+      ],
+      "github:flat_earth::all_claims_debunked": [
+        0.889489538398478
+      ],
+      "github:flat_earth::alt_curvature_hidden": [
+        0.9104359655350706
+      ],
+      "github:flat_earth::alt_eclipse": [
+        0.8265063062228108
+      ],
+      "github:flat_earth::alt_eratosthenes": [
+        0.9621806842972968
+      ],
+      "github:flat_earth::alt_gps_towers": [
+        0.9067094278695053
+      ],
+      "github:flat_earth::alt_horizon_flat": [
+        0.9476504492530815
+      ],
+      "github:flat_earth::alt_ice_wall": [
+        0.7381882526716633
+      ],
+      "github:flat_earth::alt_photos_cgi": [
+        0.8312600936551002
+      ],
+      "github:flat_earth::alt_ships_perspective": [
+        0.9628692002972827
+      ],
+      "github:flat_earth::alt_water_flat": [
+        0.9476504492530815
+      ],
+      "github:flat_earth::antarctica_science": [
+        0.8075983606517586
+      ],
+      "github:flat_earth::conspiracy_impossible": [
+        0.983592884235925
+      ],
+      "github:flat_earth::curvature_science": [
+        0.9665841145978094
+      ],
+      "github:flat_earth::earth_is_flat": [
+        4.351220176168834e-05
+      ],
+      "github:flat_earth::earth_is_sphere": [
+        0.9999970825211631
+      ],
+      "github:flat_earth::eratosthenes_confirms_sphere": [
+        0.9954360265787888
+      ],
+      "github:flat_earth::flat_horizon_science": [
+        0.9804249706388227
+      ],
+      "github:flat_earth::gps_science": [
+        0.9930657415162385
+      ],
+      "github:flat_earth::lunar_eclipse_science": [
+        0.9871182134909865
+      ],
+      "github:flat_earth::obs_24h_sun": [
+        0.9997309395346412
+      ],
+      "github:flat_earth::obs_antarctica_restricted": [
+        0.8071538982892605
+      ],
+      "github:flat_earth::obs_circumnavigation_air": [
+        0.9997309395346412
+      ],
+      "github:flat_earth::obs_circumnavigation_sea": [
+        0.9997309395346412
+      ],
+      "github:flat_earth::obs_circumnavigation_south": [
+        0.9991766341700146
+      ],
+      "github:flat_earth::obs_eratosthenes": [
+        0.9954589627939525
+      ],
+      "github:flat_earth::obs_flat_horizon": [
+        0.9804246268485094
+      ],
+      "github:flat_earth::obs_gps": [
+        0.993070595539027
+      ],
+      "github:flat_earth::obs_lunar_eclipse": [
+        0.9871135517014021
+      ],
+      "github:flat_earth::obs_millions_involved": [
+        0.9922533260200933
+      ],
+      "github:flat_earth::obs_no_visible_curvature": [
+        0.9665672504301137
+      ],
+      "github:flat_earth::obs_ships_disappear": [
+        0.9961712914014558
+      ],
+      "github:flat_earth::obs_space_photos": [
+        0.9927906649844932
+      ],
+      "github:flat_earth::obs_stars_north": [
+        0.9997309395346412
+      ],
+      "github:flat_earth::obs_stars_south": [
+        0.9997309395346412
+      ],
+      "github:flat_earth::obs_timezones": [
+        0.9997309395346412
+      ],
+      "github:flat_earth::obs_water_level": [
+        0.9804246268485094
+      ],
+      "github:flat_earth::ships_science": [
+        0.9961526644503094
+      ],
+      "github:flat_earth::space_photos_science": [
+        0.9928029499312844
+      ],
+      "github:flat_earth::sphere_xor_flat": [
+        0.9999784400463183
+      ],
+      "github:flat_earth::water_level_science": [
+        0.9804249706388227
+      ]
+    },
+    "converged": true,
+    "direction_changes": {},
+    "iterations_run": 2,
+    "max_change_at_stop": 0.0,
+    "treewidth": 6
+  },
+  "gaia_lang_version": "0.4.3",
+  "ir_hash": "sha256:c766699fa50e8010f99015220bcc597b3acc7946e96c8a5c177b908f56d3c240"
+}

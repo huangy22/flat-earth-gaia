@@ -1,0 +1,78 @@
+{
+  "holes": [
+    {
+      "content": "《南极条约》（1959年签署，1961年生效）的目的是保护南极环境和促进科学研究合作，而非隐藏地球形状。截至2024年，30个国家在南极洲运营约70个科学考察站，每年约有5,000名科研人员在南极工作。此外，每年约有超过100,000名游客通过商业旅游公司访问南极半岛。多人已完成南极洲的横穿和环绕——包括2018-19年Colin O'Brady的无辅助独自横穿南极洲（1,500 km），以及多次环南极航行。南极洲面积约1,420万平方公里，是一个真实的大陆，而非无限延伸的冰墙。",
+      "content_hash": "c21fe7954a751c3b2b4ba41a01c7671221a2d8625b67d2451168cb6bb552e17b",
+      "interface_hash": "sha256:dd27564a1a2e262953d29f039e2b0ecef548fac73b41e8b0a8adf55d6c8c96ae",
+      "label": "antarctica_science",
+      "qid": "github:flat_earth::antarctica_science",
+      "required_by": [
+        "github:flat_earth::earth_is_sphere"
+      ]
+    },
+    {
+      "content": "在10-12 km高度，地平线到观察者的视角偏差约3.2°，曲率弯曲约0.2°，通过飞机的小窗口（视场角约30-40°）几乎无法察觉。然而高空气球在30-40 km高度拍摄的照片和视频中，曲率清晰可见。2012年Felix Baumgartner从39 km高空跳伞时的摄像机清晰记录了弯曲的地平线。国际空间站（ISS，高度约408 km）的实时视频流则展示了完整的球形地球。",
+      "content_hash": "ad8388c57ba0e9e39e458a66f4f3ae5887a279d41d2ccaaa91dbdfe70e3a7a39",
+      "interface_hash": "sha256:3e1fa0f51bba6661baee7b1bc4c8aaf53d8216e61081d66be93a3ad6a6b4ba40",
+      "label": "curvature_science",
+      "qid": "github:flat_earth::curvature_science",
+      "required_by": [
+        "github:flat_earth::earth_is_sphere"
+      ]
+    },
+    {
+      "content": "地球赤道半径约6,378 km，站在海拔2 m处的观察者视野范围约5 km。在5 km的弧长上，地球曲率导致的偏差仅约2 m（约0.04%），远低于人眼的分辨能力。即使在10 km高空的飞机上，地平线的曲率也仅约0.2°，需要大视场角才能察觉。当观测高度超过约20 km时（如高空气球），曲率在照片中清晰可见。",
+      "content_hash": "69bd4b3955634b7f8a3286c870cc6448cbf9ebb71802df1cc0ac4421cf675d26",
+      "interface_hash": "sha256:80dfa02957b8443ec88061f9d7f228a28a3819c04a527490ecaf0812d4365565",
+      "label": "flat_horizon_science",
+      "qid": "github:flat_earth::flat_horizon_science",
+      "required_by": [
+        "github:flat_earth::earth_is_sphere"
+      ]
+    },
+    {
+      "content": "如果地球是平的，维持'球形地球'骗局需要以下机构和人员全部参与阴谋：NASA（约18,000名员工）、ESA、JAXA、Roscosmos、CNSA、ISRO等70+国家的航天机构；全球数万名天文学家、物理学家、测量学家；所有航空公司的飞行员和空管人员；所有远洋航海者；所有通信卫星运营商；以及历史上从毕达哥拉斯到爱因斯坦2,500年间的无数科学家。保守估计涉及数百万人。",
+      "content_hash": "dfc293546c7fa1fc783f99c07a9838cf7571abf57898d81de0a5c53e289cc1bc",
+      "interface_hash": "sha256:591478c0668143cbbeb984eb090e17b64fe4b9be7ce94e3d63b75149e8385825",
+      "label": "obs_millions_involved",
+      "qid": "github:flat_earth::obs_millions_involved",
+      "required_by": [
+        "github:flat_earth::earth_is_sphere"
+      ]
+    },
+    {
+      "content": "船只从底部消失是地球曲率的直接证据。在球面上，远处物体的下部会被曲率遮挡。以海拔2 m的观察者为例，距离约5 km处地球表面下降约2 m，恰好足以遮挡船体。使用望远镜可以延长观察距离但不能使已消失的船体重新出现——因为它们确实被地球曲面遮挡了。",
+      "content_hash": "f630259967f3e9a05412bf4ee9143ed0b03c510d4b1ca57cd6043877dc4cc15e",
+      "interface_hash": "sha256:4f9b199e60657dfa7a793dbd2c3019aaa3e7b28c0ca5275999c8a0af4c53e26f",
+      "label": "ships_science",
+      "qid": "github:flat_earth::ships_science",
+      "required_by": [
+        "github:flat_earth::earth_is_sphere"
+      ]
+    },
+    {
+      "content": "地球的球形照片来自多个独立来源：NASA（美国）、ESA（欧洲）、JAXA（日本）、CNSA（中国）、ISRO（印度）、Roscosmos（俄罗斯）等机构的卫星和载人航天任务，以及SpaceX等私营公司的任务。中国的风云系列气象卫星、嫦娥探月工程的返回途中照片，以及国际空间站的24/7实时视频流，都独立确认了地球的球形。任何业余无线电爱好者都可以接收气象卫星的下行链路信号并自行合成地球图像。",
+      "content_hash": "84a9e553333d80ef3e4527d56f9eb7b5df7aadf2533b4c6b00fc7999bdde3a10",
+      "interface_hash": "sha256:446d52bdbbed3f41227469921585440be7eaaea790ac8d00abf86ce9fcef9b8a",
+      "label": "space_photos_science",
+      "qid": "github:flat_earth::space_photos_science",
+      "required_by": [
+        "github:flat_earth::earth_is_sphere"
+      ]
+    },
+    {
+      "content": "根据万有引力定律，地球表面的重力指向地心方向。静止水体的表面与等势面（等重力位面）一致，在球形地球上等势面是球面。大尺度水体确实是弯曲的：大地测量学精确测量显示，贝德福德水平实验（Bedford Level Experiment）在9.7 km距离上水面曲率约7.4 m——Alfred Russel Wallace在1870年的实验中精确测量到了这一曲率偏差，驳斥了Rowbotham的地平说主张。",
+      "content_hash": "092f45583389b309cc3ff012b818bfe789be488a61e02f470b1f185e88376aa2",
+      "interface_hash": "sha256:b8add01012dc405650c678c5d51559a19d340560103a78aadedf24d9b8b14ebe",
+      "label": "water_level_science",
+      "qid": "github:flat_earth::water_level_science",
+      "required_by": [
+        "github:flat_earth::earth_is_sphere"
+      ]
+    }
+  ],
+  "ir_hash": "sha256:c766699fa50e8010f99015220bcc597b3acc7946e96c8a5c177b908f56d3c240",
+  "manifest_schema_version": 1,
+  "package": "flat-earth",
+  "version": "0.1.0"
+}

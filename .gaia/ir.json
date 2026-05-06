@@ -1,0 +1,3326 @@
+{
+  "ir_hash": "sha256:c766699fa50e8010f99015220bcc597b3acc7946e96c8a5c177b908f56d3c240",
+  "knowledges": [
+    {
+      "content": "自公元前3世纪埃拉托斯特尼首次精确测量地球周长以来，科学界已达成共识：地球是一个略扁的椭球体（赤道半径约6,378 km，极半径约6,357 km）。现代大地测量学、卫星观测和太空探索均证实了这一结论。国际大地测量学与地球物理学联合会(IUGG)提供了精确的地球参考椭球体参数（WGS 84）。",
+      "content_hash": "90d2acfdf4eb4fa95266ec5b9c8974d90a2431020376dc0531000d198e978136",
+      "declaration_index": 0,
+      "exported": false,
+      "id": "github:flat_earth::scientific_consensus",
+      "label": "scientific_consensus",
+      "module": "motivation",
+      "parameters": [],
+      "title": "科学共识：地球是椭球体",
+      "type": "setting"
+    },
+    {
+      "content": "现代地平说运动可追溯至19世纪英国作家塞缪尔·罗伯特汉（Samuel Rowbotham），他在1865年出版的《天文学探究》中提出地球是以北极为中心的平坦圆盘。2004年，Daniel Shenton重建了地平说学会（Flat Earth Society），该运动借助社交媒体和YouTube在2010年代后获得了新的关注度。",
+      "content_hash": "32b744f33384d0688beb23d021745801ed46fd4c8e57da017a84afc40c9fec29",
+      "declaration_index": 1,
+      "exported": false,
+      "id": "github:flat_earth::flat_earth_origin",
+      "label": "flat_earth_origin",
+      "module": "motivation",
+      "parameters": [],
+      "title": "地平说运动的起源",
+      "type": "setting"
+    },
+    {
+      "content": "地球是一个略扁的椭球体，赤道周长约40,075 km，从太空观测呈球形。这一结论得到了天文学、物理学、大地测量学、航天工程等多学科独立证据的支持，且被全球所有国家的航天机构和科学院所认可。",
+      "content_hash": "79726c93ad9ba229476c433869d5f646dd28e88f5ebfc161a20c1f5c5601b123",
+      "declaration_index": 2,
+      "exported": true,
+      "id": "github:flat_earth::earth_is_sphere",
+      "label": "earth_is_sphere",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "all_claims_debunked",
+              "conspiracy_impossible"
+            ]
+          }
+        }
+      },
+      "module": "motivation",
+      "parameters": [],
+      "title": "地球是球体",
+      "type": "claim"
+    },
+    {
+      "content": "地球是一个以北极为中心的平坦圆盘，南极洲是环绕圆盘边缘的冰墙。太阳和月亮是距地面约5,000 km的小型天体，在平面上方做圆周运动。所有太空照片都是伪造的，全球航天机构和科学界共同参与了欺骗。",
+      "content_hash": "ad769ffa7ac9c6745db8c33b23e9183f7f930a3d808ac9e1871c363cc234307d",
+      "declaration_index": 3,
+      "exported": true,
+      "id": "github:flat_earth::earth_is_flat",
+      "label": "earth_is_flat",
+      "metadata": {
+        "prior": 0.02
+      },
+      "module": "motivation",
+      "parameters": [],
+      "title": "地球是平面",
+      "type": "claim"
+    },
+    {
+      "content": "opposite_truth(A, B)",
+      "content_hash": "faf7a1f4b55e7d7efd70f095476d9d55c2e2feae0488c157754bb3cb5bc32772",
+      "declaration_index": 4,
+      "exported": false,
+      "id": "github:flat_earth::sphere_xor_flat",
+      "label": "sphere_xor_flat",
+      "metadata": {
+        "helper_kind": "complement_result"
+      },
+      "module": "motivation",
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "站在海边或平原上观察，地平线看起来是一条完美的直线，没有明显的弯曲，无论观察者朝哪个方向看都是如此。",
+      "content_hash": "816502a0f7e5625ce8f3de018e833352c12156374d41f0e7b8a9fc330677b07e",
+      "declaration_index": 0,
+      "exported": false,
+      "id": "github:flat_earth::obs_flat_horizon",
+      "label": "obs_flat_horizon",
+      "metadata": {
+        "prior": 0.95
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "观察：地平线看起来是平的",
+      "type": "claim"
+    },
+    {
+      "content": "地球赤道半径约6,378 km，站在海拔2 m处的观察者视野范围约5 km。在5 km的弧长上，地球曲率导致的偏差仅约2 m（约0.04%），远低于人眼的分辨能力。即使在10 km高空的飞机上，地平线的曲率也仅约0.2°，需要大视场角才能察觉。当观测高度超过约20 km时（如高空气球），曲率在照片中清晰可见。",
+      "content_hash": "69bd4b3955634b7f8a3286c870cc6448cbf9ebb71802df1cc0ac4421cf675d26",
+      "declaration_index": 1,
+      "exported": false,
+      "id": "github:flat_earth::flat_horizon_science",
+      "label": "flat_horizon_science",
+      "metadata": {
+        "prior": 0.95
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "科学解释：地球半径太大，近距离曲率不可见",
+      "type": "claim"
+    },
+    {
+      "content": "地平线看起来是平的，因为地球本身就是平的——如果地球是球体，我们应该能看到弯曲的地平线。",
+      "content_hash": "07d70917cb6cbaf2f04010101ef7768f423162e37bb8462af704c613c89558ed",
+      "declaration_index": 2,
+      "exported": false,
+      "id": "github:flat_earth::alt_horizon_flat",
+      "label": "alt_horizon_flat",
+      "metadata": {
+        "prior": 0.05
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "地平说解释：地平线平直证明地球是平的",
+      "type": "claim"
+    },
+    {
+      "content": "compare(地球赤道半径约6,378 km，站在海拔2 m处的观察者视野范围约5 km。在5 km的弧长上，地球曲率导致的偏差仅约2 m（约0.04%），远低于人眼的分辨能力。即使在10 km高空的飞机上，地平线的曲率也仅约0.2°，需要大视场角才能察觉。当观测高度超过约20 km时（如高空气球），曲率在照片中清晰可见。, 地平线看起来是平的，因为地球本身就是平的——如果地球是球体，我们应该能看到弯曲的地平线。, 站在海边或平原上观察，地平线看起来是一条完美的直线，没有明显的弯曲，无论观察者朝哪个方向看都是如此。)",
+      "content_hash": "270185e1046fcb7bdf26cff4e64ffa4f6c066d0851763d4f156a114559f0c334",
+      "declaration_index": 3,
+      "exported": false,
+      "id": "github:flat_earth::_anon_000",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alt_horizon_flat",
+              "flat_horizon_science"
+            ]
+          }
+        },
+        "generated": true,
+        "helper_kind": "comparison_claim"
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "日常观察中，湖泊、水池等静止水面看起来是完全平坦的，水总是找到自己的水平面（water finds its level）。",
+      "content_hash": "9c2d24ecd9b6cf0c05f11f93f145cbce5ff38b626ea73bcd6955439bcbdcb6c0",
+      "declaration_index": 5,
+      "exported": false,
+      "id": "github:flat_earth::obs_water_level",
+      "label": "obs_water_level",
+      "metadata": {
+        "prior": 0.95
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "观察：静止水面看起来是平的",
+      "type": "claim"
+    },
+    {
+      "content": "根据万有引力定律，地球表面的重力指向地心方向。静止水体的表面与等势面（等重力位面）一致，在球形地球上等势面是球面。大尺度水体确实是弯曲的：大地测量学精确测量显示，贝德福德水平实验（Bedford Level Experiment）在9.7 km距离上水面曲率约7.4 m——Alfred Russel Wallace在1870年的实验中精确测量到了这一曲率偏差，驳斥了Rowbotham的地平说主张。",
+      "content_hash": "092f45583389b309cc3ff012b818bfe789be488a61e02f470b1f185e88376aa2",
+      "declaration_index": 6,
+      "exported": false,
+      "id": "github:flat_earth::water_level_science",
+      "label": "water_level_science",
+      "metadata": {
+        "prior": 0.95
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "科学解释：重力使水面呈球面",
+      "type": "claim"
+    },
+    {
+      "content": "水面总是平的证明地球是平的——如果地球是球体，水不可能'粘'在球面上，应该流到最低点聚集。",
+      "content_hash": "f5527430bbe99d7151146f2ab40c879714952be3bc88ba5c969ac535aa19c1d0",
+      "declaration_index": 7,
+      "exported": false,
+      "id": "github:flat_earth::alt_water_flat",
+      "label": "alt_water_flat",
+      "metadata": {
+        "prior": 0.05
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "地平说解释：水面平坦证明地表平坦",
+      "type": "claim"
+    },
+    {
+      "content": "compare(根据万有引力定律，地球表面的重力指向地心方向。静止水体的表面与等势面（等重力位面）一致，在球形地球上等势面是球面。大尺度水体确实是弯曲的：大地测量学精确测量显示，贝德福德水平实验（Bedford Level Experiment）在9.7 km距离上水面曲率约7.4 m——Alfred Russel Wallace在1870年的实验中精确测量到了这一曲率偏差，驳斥了Rowbotham的地平说主张。, 水面总是平的证明地球是平的——如果地球是球体，水不可能'粘'在球面上，应该流到最低点聚集。, 日常观察中，湖泊、水池等静止水面看起来是完全平坦的，水总是找到自己的水平面（water finds its level）。)",
+      "content_hash": "608a5746682dfe42f3a206dacb2ba60bce06ebad35a304ce2b02dcf18378dea9",
+      "declaration_index": 8,
+      "exported": false,
+      "id": "github:flat_earth::_anon_001",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alt_water_flat",
+              "water_level_science"
+            ]
+          }
+        },
+        "generated": true,
+        "helper_kind": "comparison_claim"
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "从商业飞机巡航高度（约10-12 km）向窗外看，地平线仍然看起来基本平直，感觉不到地球在弯曲。",
+      "content_hash": "c25e2617a8ba617cf45a69618d57f00330adbcd69e083659c10c89b1c9cbfebc",
+      "declaration_index": 10,
+      "exported": false,
+      "id": "github:flat_earth::obs_no_visible_curvature",
+      "label": "obs_no_visible_curvature",
+      "metadata": {
+        "prior": 0.95
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "观察：飞机高度看不到明显曲率",
+      "type": "claim"
+    },
+    {
+      "content": "在10-12 km高度，地平线到观察者的视角偏差约3.2°，曲率弯曲约0.2°，通过飞机的小窗口（视场角约30-40°）几乎无法察觉。然而高空气球在30-40 km高度拍摄的照片和视频中，曲率清晰可见。2012年Felix Baumgartner从39 km高空跳伞时的摄像机清晰记录了弯曲的地平线。国际空间站（ISS，高度约408 km）的实时视频流则展示了完整的球形地球。",
+      "content_hash": "ad8388c57ba0e9e39e458a66f4f3ae5887a279d41d2ccaaa91dbdfe70e3a7a39",
+      "declaration_index": 11,
+      "exported": false,
+      "id": "github:flat_earth::curvature_science",
+      "label": "curvature_science",
+      "metadata": {
+        "prior": 0.95
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "科学解释：曲率在更高海拔处清晰可见",
+      "type": "claim"
+    },
+    {
+      "content": "所有声称展示地球曲率的高空照片和视频都使用了鱼眼镜头制造弯曲效果，或者直接是CGI合成的虚假图像。",
+      "content_hash": "4fe366ad476fc1934ece2c1a12187f6d874b120f3d81a01699bbef7acd6dcd51",
+      "declaration_index": 12,
+      "exported": false,
+      "id": "github:flat_earth::alt_curvature_hidden",
+      "label": "alt_curvature_hidden",
+      "metadata": {
+        "prior": 0.03
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "地平说解释：高空照片都是鱼眼镜头/CGI伪造",
+      "type": "claim"
+    },
+    {
+      "content": "compare(在10-12 km高度，地平线到观察者的视角偏差约3.2°，曲率弯曲约0.2°，通过飞机的小窗口（视场角约30-40°）几乎无法察觉。然而高空气球在30-40 km高度拍摄的照片和视频中，曲率清晰可见。2012年Felix Baumgartner从39 km高空跳伞时的摄像机清晰记录了弯曲的地平线。国际空间站（ISS，高度约408 km）的实时视频流则展示了完整的球形地球。, 所有声称展示地球曲率的高空照片和视频都使用了鱼眼镜头制造弯曲效果，或者直接是CGI合成的虚假图像。, 从商业飞机巡航高度（约10-12 km）向窗外看，地平线仍然看起来基本平直，感觉不到地球在弯曲。)",
+      "content_hash": "070c4c2389d3d30ba21e1d56ed0d2fb5335ce502a38179b1320c383650c16ce5",
+      "declaration_index": 13,
+      "exported": false,
+      "id": "github:flat_earth::_anon_002",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alt_curvature_hidden",
+              "curvature_science"
+            ]
+          }
+        },
+        "generated": true,
+        "helper_kind": "comparison_claim"
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "普通人很难前往南极洲内陆，各国政府通过《南极条约》限制了对南极的访问。地平说认为这是为了阻止人们发现'冰墙'真相。",
+      "content_hash": "20e6dd967421f22c6806d2a34c6938f27495b94733a2ca520172f9398ca9a4df",
+      "declaration_index": 15,
+      "exported": false,
+      "id": "github:flat_earth::obs_antarctica_restricted",
+      "label": "obs_antarctica_restricted",
+      "metadata": {
+        "prior": 0.8
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "观察：南极访问受限",
+      "type": "claim"
+    },
+    {
+      "content": "《南极条约》（1959年签署，1961年生效）的目的是保护南极环境和促进科学研究合作，而非隐藏地球形状。截至2024年，30个国家在南极洲运营约70个科学考察站，每年约有5,000名科研人员在南极工作。此外，每年约有超过100,000名游客通过商业旅游公司访问南极半岛。多人已完成南极洲的横穿和环绕——包括2018-19年Colin O'Brady的无辅助独自横穿南极洲（1,500 km），以及多次环南极航行。南极洲面积约1,420万平方公里，是一个真实的大陆，而非无限延伸的冰墙。",
+      "content_hash": "c21fe7954a751c3b2b4ba41a01c7671221a2d8625b67d2451168cb6bb552e17b",
+      "declaration_index": 16,
+      "exported": false,
+      "id": "github:flat_earth::antarctica_science",
+      "label": "antarctica_science",
+      "metadata": {
+        "prior": 0.95
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "科学解释：南极条约保护环境，南极可正常访问",
+      "type": "claim"
+    },
+    {
+      "content": "南极洲不是一个大陆，而是环绕平面地球边缘的冰墙。各国政府合谋通过《南极条约》阻止人们发现真相。所有声称横穿南极或到达过南极点的人都在撒谎。",
+      "content_hash": "d22ebf703cfce8f8cd9af145944a3d33918d20cae3f15211ee017702288f7b7c",
+      "declaration_index": 17,
+      "exported": false,
+      "id": "github:flat_earth::alt_ice_wall",
+      "label": "alt_ice_wall",
+      "metadata": {
+        "prior": 0.02
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "地平说解释：南极是冰墙，政府合谋隐瞒",
+      "type": "claim"
+    },
+    {
+      "content": "compare(《南极条约》（1959年签署，1961年生效）的目的是保护南极环境和促进科学研究合作，而非隐藏地球形状。截至2024年，30个国家在南极洲运营约70个科学考察站，每年约有5,000名科研人员在南极工作。此外，每年约有超过100,000名游客通过商业旅游公司访问南极半岛。多人已完成南极洲的横穿和环绕——包括2018-19年Colin O'Brady的无辅助独自横穿南极洲（1,500 km），以及多次环南极航行。南极洲面积约1,420万平方公里，是一个真实的大陆，而非无限延伸的冰墙。, 南极洲不是一个大陆，而是环绕平面地球边缘的冰墙。各国政府合谋通过《南极条约》阻止人们发现真相。所有声称横穿南极或到达过南极点的人都在撒谎。, 普通人很难前往南极洲内陆，各国政府通过《南极条约》限制了对南极的访问。地平说认为这是为了阻止人们发现'冰墙'真相。)",
+      "content_hash": "41abff1db9fcdaf03d61a3c98d4efa7c60cb817afef3c4ef52938092bbc5a840",
+      "declaration_index": 18,
+      "exported": false,
+      "id": "github:flat_earth::_anon_003",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alt_ice_wall",
+              "antarctica_science"
+            ]
+          }
+        },
+        "generated": true,
+        "helper_kind": "comparison_claim"
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "从海岸观察远去的船只，船体从底部开始逐渐消失在地平线以下，最后只能看到桅杆顶部，直至完全消失。这一现象自古希腊时代就被亚里士多德记录。",
+      "content_hash": "15f97ed4268e68103acbaf4cea4f8da571ebe70c58a82fea3364584e84328cf0",
+      "declaration_index": 20,
+      "exported": false,
+      "id": "github:flat_earth::obs_ships_disappear",
+      "label": "obs_ships_disappear",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "观察：船只从底部开始消失在地平线",
+      "type": "claim"
+    },
+    {
+      "content": "船只从底部消失是地球曲率的直接证据。在球面上，远处物体的下部会被曲率遮挡。以海拔2 m的观察者为例，距离约5 km处地球表面下降约2 m，恰好足以遮挡船体。使用望远镜可以延长观察距离但不能使已消失的船体重新出现——因为它们确实被地球曲面遮挡了。",
+      "content_hash": "f630259967f3e9a05412bf4ee9143ed0b03c510d4b1ca57cd6043877dc4cc15e",
+      "declaration_index": 21,
+      "exported": false,
+      "id": "github:flat_earth::ships_science",
+      "label": "ships_science",
+      "metadata": {
+        "prior": 0.95
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "科学解释：球面曲率遮挡船体下部",
+      "type": "claim"
+    },
+    {
+      "content": "船只消失只是因为透视效果和人眼分辨率有限——用足够强的望远镜或长焦镜头总能把'消失'的船只重新看到。",
+      "content_hash": "c11d95cad5a47a112d983efe4a1948bd2db97b4b5c1f450157ca185f8df9c11a",
+      "declaration_index": 22,
+      "exported": false,
+      "id": "github:flat_earth::alt_ships_perspective",
+      "label": "alt_ships_perspective",
+      "metadata": {
+        "prior": 0.05
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "地平说解释：透视效果导致船只'消失'",
+      "type": "claim"
+    },
+    {
+      "content": "compare(船只从底部消失是地球曲率的直接证据。在球面上，远处物体的下部会被曲率遮挡。以海拔2 m的观察者为例，距离约5 km处地球表面下降约2 m，恰好足以遮挡船体。使用望远镜可以延长观察距离但不能使已消失的船体重新出现——因为它们确实被地球曲面遮挡了。, 船只消失只是因为透视效果和人眼分辨率有限——用足够强的望远镜或长焦镜头总能把'消失'的船只重新看到。, 从海岸观察远去的船只，船体从底部开始逐渐消失在地平线以下，最后只能看到桅杆顶部，直至完全消失。这一现象自古希腊时代就被亚里士多德记录。)",
+      "content_hash": "240ac95500e3b8e37baaf4c78f195eb34ebba7aced8812cfa6b0ef61b3c355e0",
+      "declaration_index": 23,
+      "exported": false,
+      "id": "github:flat_earth::_anon_004",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alt_ships_perspective",
+              "ships_science"
+            ]
+          }
+        },
+        "generated": true,
+        "helper_kind": "comparison_claim"
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "NASA和其他航天机构发布了大量从太空拍摄的地球照片，包括1972年阿波罗17号拍摄的著名'蓝色弹珠'照片，均显示地球是一个球体。",
+      "content_hash": "8833aa6bf7ac6049deaacac8719d200d147efb275d9c30f42c23b75f0ad9b893",
+      "declaration_index": 25,
+      "exported": false,
+      "id": "github:flat_earth::obs_space_photos",
+      "label": "obs_space_photos",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "观察：太空照片显示地球是球体",
+      "type": "claim"
+    },
+    {
+      "content": "地球的球形照片来自多个独立来源：NASA（美国）、ESA（欧洲）、JAXA（日本）、CNSA（中国）、ISRO（印度）、Roscosmos（俄罗斯）等机构的卫星和载人航天任务，以及SpaceX等私营公司的任务。中国的风云系列气象卫星、嫦娥探月工程的返回途中照片，以及国际空间站的24/7实时视频流，都独立确认了地球的球形。任何业余无线电爱好者都可以接收气象卫星的下行链路信号并自行合成地球图像。",
+      "content_hash": "84a9e553333d80ef3e4527d56f9eb7b5df7aadf2533b4c6b00fc7999bdde3a10",
+      "declaration_index": 26,
+      "exported": false,
+      "id": "github:flat_earth::space_photos_science",
+      "label": "space_photos_science",
+      "metadata": {
+        "prior": 0.98
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "科学解释：多国独立航天器确认地球球形",
+      "type": "claim"
+    },
+    {
+      "content": "所有太空照片都是NASA用CGI合成的，其他国家的航天机构也参与了这一全球性欺骗。国际空间站的'实时视频'也是在绿幕前拍摄的特效。",
+      "content_hash": "97409e0a37ef5f948eec98d3d0a2fb8852c3f27f6d27c2a1ea261482e6abd05b",
+      "declaration_index": 27,
+      "exported": false,
+      "id": "github:flat_earth::alt_photos_cgi",
+      "label": "alt_photos_cgi",
+      "metadata": {
+        "prior": 0.01
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "地平说解释：所有太空照片都是CGI伪造",
+      "type": "claim"
+    },
+    {
+      "content": "compare(地球的球形照片来自多个独立来源：NASA（美国）、ESA（欧洲）、JAXA（日本）、CNSA（中国）、ISRO（印度）、Roscosmos（俄罗斯）等机构的卫星和载人航天任务，以及SpaceX等私营公司的任务。中国的风云系列气象卫星、嫦娥探月工程的返回途中照片，以及国际空间站的24/7实时视频流，都独立确认了地球的球形。任何业余无线电爱好者都可以接收气象卫星的下行链路信号并自行合成地球图像。, 所有太空照片都是NASA用CGI合成的，其他国家的航天机构也参与了这一全球性欺骗。国际空间站的'实时视频'也是在绿幕前拍摄的特效。, NASA和其他航天机构发布了大量从太空拍摄的地球照片，包括1972年阿波罗17号拍摄的著名'蓝色弹珠'照片，均显示地球是一个球体。)",
+      "content_hash": "e75399738a104260d77fc42cbcba17ede91d85b9c008f93a752fcf0c619ca803",
+      "declaration_index": 28,
+      "exported": false,
+      "id": "github:flat_earth::_anon_005",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alt_photos_cgi",
+              "space_photos_science"
+            ]
+          }
+        },
+        "generated": true,
+        "helper_kind": "comparison_claim"
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "地平说的六大常见论据——地平线平直、水面平坦、看不到曲率、南极冰墙、船只消失方式、太空照片是伪造——全部有完整的科学解释，且这些解释与球形地球模型完全一致。没有任何一条地平说论据需要地球是平的来解释。",
+      "content_hash": "01dc6de65de8e15f8c4e850b735326e8eaede2becdabbea82abeb52835cfd013",
+      "declaration_index": 30,
+      "exported": false,
+      "id": "github:flat_earth::all_claims_debunked",
+      "label": "all_claims_debunked",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "antarctica_science",
+              "curvature_science",
+              "flat_horizon_science",
+              "ships_science",
+              "space_photos_science",
+              "water_level_science"
+            ]
+          }
+        }
+      },
+      "module": "conspiracy_claims",
+      "parameters": [],
+      "title": "所有地平说论据均已被科学反驳",
+      "type": "claim"
+    },
+    {
+      "content": "公元前240年左右，古希腊学者埃拉托斯特尼（Eratosthenes of Cyrene）担任亚历山大图书馆馆长期间，听说在夏至日正午时分，塞恩（今埃及阿斯旺）的深井中能看到太阳的倒影（即太阳直射），而同一时刻在亚历山大城阳光与垂直方向有约7.2°的夹角。",
+      "content_hash": "abdf885ea4b6ea25fa5e62b1af4d57913dc3c1de1ebedc07597bf086e793c8fc",
+      "declaration_index": 0,
+      "exported": false,
+      "id": "github:flat_earth::eratosthenes_background",
+      "label": "eratosthenes_background",
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "埃拉托斯特尼实验背景",
+      "type": "setting"
+    },
+    {
+      "content": "埃拉托斯特尼通过测量夏至正午两地的日影角度差（约7.2°，即圆周的1/50），乘以两地距离（约800 km），计算出地球周长约40,000 km。这一结果与现代测量值（40,075 km）的误差不到1%。该方法的前提假设是：(1)太阳足够远使光线平行，(2)地球是球形的。如果地球是平面，两地在同一时刻的日影角度应该相同。",
+      "content_hash": "30168ed1cdf97b75a9d7f3f78096b14f4b15e0d96fcc30c46fe864ab03331a9c",
+      "declaration_index": 1,
+      "exported": false,
+      "id": "github:flat_earth::obs_eratosthenes",
+      "label": "obs_eratosthenes",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "埃拉托斯特尼实测地球周长约40,000 km",
+      "type": "claim"
+    },
+    {
+      "content": "埃拉托斯特尼的日影角度差实验结果（40,000 km周长）与球形地球模型的预测精确吻合（现代值40,075 km，误差<1%），而地平说模型预测两地日影角度相同，与实验结果矛盾。",
+      "content_hash": "22e0d21bc8c184f3eb82970dadfced190da5fc4ee237268240fca4b9312f6ef8",
+      "declaration_index": 2,
+      "exported": false,
+      "id": "github:flat_earth::eratosthenes_confirms_sphere",
+      "label": "eratosthenes_confirms_sphere",
+      "metadata": {
+        "prior": 0.95
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "埃拉托斯特尼实验支持球形地球",
+      "type": "claim"
+    },
+    {
+      "content": "埃拉托斯特尼的实验可以用'太阳距地面很近（约5,000 km）'来解释——近距离太阳在不同地点产生不同角度的光线，不需要地球弯曲。",
+      "content_hash": "931227d1479f2aa9e99d0ef6720ab8cd1d2698821947868537cc5a2f228f2b6d",
+      "declaration_index": 3,
+      "exported": false,
+      "id": "github:flat_earth::alt_eratosthenes",
+      "label": "alt_eratosthenes",
+      "metadata": {
+        "prior": 0.05
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "地平说解释：近距离太阳导致角度差",
+      "type": "claim"
+    },
+    {
+      "content": "compare(埃拉托斯特尼的日影角度差实验结果（40,000 km周长）与球形地球模型的预测精确吻合（现代值40,075 km，误差<1%），而地平说模型预测两地日影角度相同，与实验结果矛盾。, 埃拉托斯特尼的实验可以用'太阳距地面很近（约5,000 km）'来解释——近距离太阳在不同地点产生不同角度的光线，不需要地球弯曲。, 埃拉托斯特尼通过测量夏至正午两地的日影角度差（约7.2°，即圆周的1/50），乘以两地距离（约800 km），计算出地球周长约40,000 km。这一结果与现代测量值（40,075 km）的误差不到1%。该方法的前提假设是：(1)太阳足够远使光线平行，(2)地球是球形的。如果地球是平面，两地在同一时刻的日影角度应该相同。)",
+      "content_hash": "bbd0737a9ce6b80c6b4584b5649d5b1e0b1577d810a0201f0032df2255f4daa6",
+      "declaration_index": 4,
+      "exported": false,
+      "id": "github:flat_earth::_anon_006",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alt_eratosthenes",
+              "eratosthenes_confirms_sphere"
+            ]
+          }
+        },
+        "generated": true,
+        "helper_kind": "comparison_claim"
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "在北半球观察，所有恒星围绕北极星（Polaris）做圆周运动，北极星的仰角等于观察者的纬度——例如在北纬45°看北极星仰角恰好是45°，在赤道看北极星在地平线上（仰角0°），在南半球则完全看不到北极星。",
+      "content_hash": "dd82becfdd45ae5b4669a4781f7aa33d131825e699b378372cae8e5fa9755902",
+      "declaration_index": 6,
+      "exported": false,
+      "id": "github:flat_earth::obs_stars_north",
+      "label": "obs_stars_north",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "北半球观测：北极星仰角等于纬度",
+      "type": "claim"
+    },
+    {
+      "content": "在南半球，恒星围绕南天极做圆周运动。南半球的观察者可以看到北半球看不到的星座（如南十字座），反之亦然。两个相距足够远的南半球观察者（如澳大利亚和南非）在同一时刻看到的南天极方向相同，这只有在球面上才成立。",
+      "content_hash": "cd7cdd89542856266f8b4a17a975bc366e2f033b5edcdad240588996c99cb446",
+      "declaration_index": 7,
+      "exported": false,
+      "id": "github:flat_earth::obs_stars_south",
+      "label": "obs_stars_south",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "南半球观测：独立的南天极旋转中心",
+      "type": "claim"
+    },
+    {
+      "content": "1519-1522年，费迪南德·麦哲伦的船队完成了人类首次环球航行。此后500年间，无数次环球航行和环球飞行成功完成。所有环球旅行的距离与球形地球模型预测的距离一致（约40,000 km），而地平说模型（以北极为中心的平面投影）预测的南半球距离会远大于实际。",
+      "content_hash": "ee8384bb39790a35a2015c41783cb4c0a224048af42dd8ee4255cad96754e3e0",
+      "declaration_index": 9,
+      "exported": false,
+      "id": "github:flat_earth::obs_circumnavigation_sea",
+      "label": "obs_circumnavigation_sea",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "海上环球航行：500年实践",
+      "type": "claim"
+    },
+    {
+      "content": "商业航线在南半球的飞行时间与球形地球模型的预测完全吻合。例如从澳大利亚悉尼飞往南美洲圣地亚哥的直飞航班约12.5小时，飞行距离约11,300 km，这与球形地球上的大圆航线距离一致。在地平说的平面投影地图上，这一航线需要横跨整个'平面'，距离将超过30,000 km，飞行时间应该超过30小时——与事实严重矛盾。",
+      "content_hash": "4abbb2bd8b6972e23702a8cb5229ebbf12d0b6bc64cab2bd92ec90c8d82bc189",
+      "declaration_index": 10,
+      "exported": false,
+      "id": "github:flat_earth::obs_circumnavigation_air",
+      "label": "obs_circumnavigation_air",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "南半球航线时间与球形模型一致",
+      "type": "claim"
+    },
+    {
+      "content": "南极洲已被多次环绕航行。最新的一次是2022-23赛季，一艘帆船完成了南极洲的完整环绕，总航程约24,000 km，耗时约3个月。这个距离与球形地球上南纬60°附近的周长一致。如果地球是平面（南极是边缘冰墙），环绕'冰墙'的距离将超过130,000 km。",
+      "content_hash": "cf93357e6b2690ee3600df5444e410da648f40fd2fc2043573634e98f9aa940c",
+      "declaration_index": 11,
+      "exported": false,
+      "id": "github:flat_earth::obs_circumnavigation_south",
+      "label": "obs_circumnavigation_south",
+      "metadata": {
+        "prior": 0.97
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "南极洲环绕航行距离与球形模型一致",
+      "type": "claim"
+    },
+    {
+      "content": "在月食期间，地球投射在月球上的阴影始终是圆形的，无论月食发生时地球的朝向如何。自人类有记录以来，已观测到数千次月食，地球阴影从未呈现出非圆形形状。亚里士多德在公元前350年就以此作为地球是球体的论据。",
+      "content_hash": "33537f7a5e650ed4fc1c83cf9f9f820d1ceb269d42065c549a35215979f39a86",
+      "declaration_index": 14,
+      "exported": false,
+      "id": "github:flat_earth::obs_lunar_eclipse",
+      "label": "obs_lunar_eclipse",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "月食中地球阴影始终是圆形",
+      "type": "claim"
+    },
+    {
+      "content": "只有球体在任何方向上投射的阴影都是圆形的。圆盘（平面地球）只有在光源正对盘面时投射圆形阴影；侧面照射时，阴影将是椭圆或线形。由于月食发生在地球不同朝向（不同季节、不同时间），如果地球是平面，至少某些月食中应该出现椭圆或线形阴影。然而历史记录中从未观察到非圆形的地球阴影。",
+      "content_hash": "00cca5a4997639c94e5e030d93e82d3a0c16798ddb394fb4d8ecc71374d6ee57",
+      "declaration_index": 15,
+      "exported": false,
+      "id": "github:flat_earth::lunar_eclipse_science",
+      "label": "lunar_eclipse_science",
+      "metadata": {
+        "prior": 0.97
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "科学解释：只有球体始终投射圆形阴影",
+      "type": "claim"
+    },
+    {
+      "content": "月食不是由地球阴影引起的，而是由一个不可见的'反月'天体遮挡月球造成的。",
+      "content_hash": "3c6b1fbf68c57574e0fc0082d6e706d14fec2af668b3739eac6485f5c0942dba",
+      "declaration_index": 16,
+      "exported": false,
+      "id": "github:flat_earth::alt_eclipse",
+      "label": "alt_eclipse",
+      "metadata": {
+        "prior": 0.01
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "地平说解释：不可见天体遮挡月球",
+      "type": "claim"
+    },
+    {
+      "content": "compare(只有球体在任何方向上投射的阴影都是圆形的。圆盘（平面地球）只有在光源正对盘面时投射圆形阴影；侧面照射时，阴影将是椭圆或线形。由于月食发生在地球不同朝向（不同季节、不同时间），如果地球是平面，至少某些月食中应该出现椭圆或线形阴影。然而历史记录中从未观察到非圆形的地球阴影。, 月食不是由地球阴影引起的，而是由一个不可见的'反月'天体遮挡月球造成的。, 在月食期间，地球投射在月球上的阴影始终是圆形的，无论月食发生时地球的朝向如何。自人类有记录以来，已观测到数千次月食，地球阴影从未呈现出非圆形形状。亚里士多德在公元前350年就以此作为地球是球体的论据。)",
+      "content_hash": "6345705141a91c8b11abfda85aa10a11bbd68e43c5066bdc1ef4cf590f1bfae4",
+      "declaration_index": 17,
+      "exported": false,
+      "id": "github:flat_earth::_anon_007",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alt_eclipse",
+              "lunar_eclipse_science"
+            ]
+          }
+        },
+        "generated": true,
+        "helper_kind": "comparison_claim"
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "地球上不同经度的地区处于不同的时区。当北京是中午12点时，纽约是凌晨0点（冬令时），伦敦是凌晨4点。在任意时刻，地球上大约一半地区处于白天，另一半处于黑夜。昼夜分界线是一条大致呈南北方向的曲线。",
+      "content_hash": "ff473c23c5f6ebfdef1a837d8fe60004cfc1d1cd82f2940c6fdfbc559e273a94",
+      "declaration_index": 19,
+      "exported": false,
+      "id": "github:flat_earth::obs_timezones",
+      "label": "obs_timezones",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "全球时区与昼夜分布",
+      "type": "claim"
+    },
+    {
+      "content": "在北极圈以北，夏季会出现极昼（连续24小时白天），冬季出现极夜。同样，在南极圈以南也出现相反季节的极昼和极夜。在南极洲科考站（如阿蒙森-斯科特南极站）的驻站人员和游客可以亲眼目睹夏季太阳24小时不落的现象。极昼/极夜现象精确符合球形地球自转轴倾斜23.5°的预测。",
+      "content_hash": "31b6429f054cab72a60ff76f35e9f9f861927069aa7093d2969178a947deb30f",
+      "declaration_index": 20,
+      "exported": false,
+      "id": "github:flat_earth::obs_24h_sun",
+      "label": "obs_24h_sun",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "两极的极昼极夜现象",
+      "type": "claim"
+    },
+    {
+      "content": "全球导航卫星系统（GPS/GLONASS/北斗/Galileo）使用24-30颗在轨卫星为全球任意位置提供米级精度的定位服务。这些系统的轨道计算完全基于球形（椭球体）地球模型和开普勒轨道力学。数十亿人每天使用这些系统，精度持续可靠。中国的北斗导航系统（BDS-3）使用35颗卫星，在亚太地区提供厘米级精度的定位增强服务。",
+      "content_hash": "e175f52b6c1b9881772fe61e47acafd17a4351e5707a6e7520c0f11644f448c4",
+      "declaration_index": 22,
+      "exported": false,
+      "id": "github:flat_earth::obs_gps",
+      "label": "obs_gps",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "GPS/北斗等卫星导航系统基于球形模型运行",
+      "type": "claim"
+    },
+    {
+      "content": "卫星导航系统的工作原理依赖于卫星在已知轨道上的精确位置和信号传播时间。轨道计算使用椭球体地球模型（WGS 84参考椭球），信号传播时间需要根据广义相对论进行修正（卫星钟因引力势差和相对速度效应每天偏差约38微秒）。如果地球模型错误，定位误差将达到数百甚至数千公里——而实际系统稳定提供米级精度，证明椭球体模型是正确的。4个独立的卫星导航系统（美国GPS、俄罗斯GLONASS、中国北斗、欧洲Galileo）使用相同的地球模型并互操作。",
+      "content_hash": "e57a1898d48afbf3d68217c76e9c14c6325e8e82d1ba069f6d3ca177776e2d47",
+      "declaration_index": 23,
+      "exported": false,
+      "id": "github:flat_earth::gps_science",
+      "label": "gps_science",
+      "metadata": {
+        "prior": 0.97
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "科学解释：卫星导航精度验证了椭球体模型",
+      "type": "claim"
+    },
+    {
+      "content": "GPS定位实际上是通过地面基站实现的，而非太空中的卫星。所有'卫星'都是虚构的。",
+      "content_hash": "a6b22fc35c657323ed74340a275ea93078b54bb2c316f2dfc99c1220794262e3",
+      "declaration_index": 24,
+      "exported": false,
+      "id": "github:flat_earth::alt_gps_towers",
+      "label": "alt_gps_towers",
+      "metadata": {
+        "prior": 0.02
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "地平说解释：GPS由地面基站而非卫星提供",
+      "type": "claim"
+    },
+    {
+      "content": "compare(卫星导航系统的工作原理依赖于卫星在已知轨道上的精确位置和信号传播时间。轨道计算使用椭球体地球模型（WGS 84参考椭球），信号传播时间需要根据广义相对论进行修正（卫星钟因引力势差和相对速度效应每天偏差约38微秒）。如果地球模型错误，定位误差将达到数百甚至数千公里——而实际系统稳定提供米级精度，证明椭球体模型是正确的。4个独立的卫星导航系统（美国GPS、俄罗斯GLONASS、中国北斗、欧洲Galileo）使用相同的地球模型并互操作。, GPS定位实际上是通过地面基站实现的，而非太空中的卫星。所有'卫星'都是虚构的。, 全球导航卫星系统（GPS/GLONASS/北斗/Galileo）使用24-30颗在轨卫星为全球任意位置提供米级精度的定位服务。这些系统的轨道计算完全基于球形（椭球体）地球模型和开普勒轨道力学。数十亿人每天使用这些系统，精度持续可靠。中国的北斗导航系统（BDS-3）使用35颗卫星，在亚太地区提供厘米级精度的定位增强服务。)",
+      "content_hash": "2964bb990d54e8d54a1273fdf5129999033ad95050b235ebeb372b78a33dabde",
+      "declaration_index": 25,
+      "exported": false,
+      "id": "github:flat_earth::_anon_008",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alt_gps_towers",
+              "gps_science"
+            ]
+          }
+        },
+        "generated": true,
+        "helper_kind": "comparison_claim"
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "如果地球是平的，维持'球形地球'骗局需要以下机构和人员全部参与阴谋：NASA（约18,000名员工）、ESA、JAXA、Roscosmos、CNSA、ISRO等70+国家的航天机构；全球数万名天文学家、物理学家、测量学家；所有航空公司的飞行员和空管人员；所有远洋航海者；所有通信卫星运营商；以及历史上从毕达哥拉斯到爱因斯坦2,500年间的无数科学家。保守估计涉及数百万人。",
+      "content_hash": "dfc293546c7fa1fc783f99c07a9838cf7571abf57898d81de0a5c53e289cc1bc",
+      "declaration_index": 27,
+      "exported": false,
+      "id": "github:flat_earth::obs_millions_involved",
+      "label": "obs_millions_involved",
+      "metadata": {
+        "prior": 0.99
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "维持地平说阴谋需要数百万人参与",
+      "type": "claim"
+    },
+    {
+      "content": "涉及数百万人的全球性阴谋在统计上是不可能的。根据David Robert Grimes 2016年发表在PLOS ONE上的阴谋持续性数学模型，超过约1,000人参与的阴谋在4年内就会被曝光。一个涉及数百万人、持续数百年的阴谋的维持概率趋近于零。在整个地平说运动历史中，从未有任何可靠的'内部人士'揭露球形地球是骗局。",
+      "content_hash": "077724000438d3b5f25a2e0dc3ca48ff15bb9679f836ed244190e57e41a0de59",
+      "declaration_index": 28,
+      "exported": false,
+      "id": "github:flat_earth::conspiracy_impossible",
+      "label": "conspiracy_impossible",
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "obs_millions_involved"
+            ]
+          }
+        }
+      },
+      "module": "independent_evidence",
+      "parameters": [],
+      "title": "大规模阴谋在统计上不可能维持",
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::flat_horizon_science,github:flat_earth::obs_flat_horizon)",
+      "content_hash": "e22bf3c185d7b832e1e4a279acf80f623ff602bdee84b0fe95e8f34bcae88cd8",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_29e91bbd",
+      "label": "__implication_result_29e91bbd",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::flat_horizon_science,github:flat_earth::obs_flat_horizon)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_50ddac118b4da054",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::alt_horizon_flat,github:flat_earth::obs_flat_horizon)",
+      "content_hash": "96a2570134c35df70da8f2ce4c19b44d24731fcf69e844ceba5204a73d0f3e57",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_8983c7a0",
+      "label": "__implication_result_8983c7a0",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::alt_horizon_flat,github:flat_earth::obs_flat_horizon)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_8196e63c0d7145ae",
+        "owning_strategy_type": "support",
+        "prior": 0.1,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::flat_horizon_science,github:flat_earth::obs_flat_horizon)",
+      "content_hash": "aeb82e96c90b1e81d08859ea8780a0d35378439bfb43d9d0f0d41476395d2510",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_4726555c",
+      "label": "__equivalence_result_4726555c",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::flat_horizon_science,github:flat_earth::obs_flat_horizon)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_0dc135c24ef00f7e",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::alt_horizon_flat,github:flat_earth::obs_flat_horizon)",
+      "content_hash": "2f4fa52776b66e8be0b76a02f1567cbc9f314d5eabe12c1211e14391f6833135",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_6c0c2247",
+      "label": "__equivalence_result_6c0c2247",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::alt_horizon_flat,github:flat_earth::obs_flat_horizon)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_0dc135c24ef00f7e",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::water_level_science,github:flat_earth::obs_water_level)",
+      "content_hash": "c5a2c79ee973349cc4a0c9beaf500200e4b1f0ee6eb793f130a4d396e8fa260f",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_ff158026",
+      "label": "__implication_result_ff158026",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::water_level_science,github:flat_earth::obs_water_level)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_32f195bc823d0a9a",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::alt_water_flat,github:flat_earth::obs_water_level)",
+      "content_hash": "d3db42d2ed3d043ac6fc305649892ca89ccff8ef8bdd181ed2f51a294d2959a1",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_21bb9d07",
+      "label": "__implication_result_21bb9d07",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::alt_water_flat,github:flat_earth::obs_water_level)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_98784ef3afa34c6c",
+        "owning_strategy_type": "support",
+        "prior": 0.1,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::water_level_science,github:flat_earth::obs_water_level)",
+      "content_hash": "e6e5689b8c9d508d92dda98250808b30efada3f99f291b6e46dd28b61221c7e4",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_638d5293",
+      "label": "__equivalence_result_638d5293",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::water_level_science,github:flat_earth::obs_water_level)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_c8ca9e063c37e31e",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::alt_water_flat,github:flat_earth::obs_water_level)",
+      "content_hash": "7b4a4d3ce8a2be804ed52df701e37971d3b4b301788b9676dea3a708d3f8c492",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_0e0d89c6",
+      "label": "__equivalence_result_0e0d89c6",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::alt_water_flat,github:flat_earth::obs_water_level)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_c8ca9e063c37e31e",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::curvature_science,github:flat_earth::obs_no_visible_curvature)",
+      "content_hash": "644fa4364b6e0b85762ec62ea11e35628100d428b0cf576ce57559defe92032e",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_99e31063",
+      "label": "__implication_result_99e31063",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::curvature_science,github:flat_earth::obs_no_visible_curvature)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_478f48ab0e024e06",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::alt_curvature_hidden,github:flat_earth::obs_no_visible_curvature)",
+      "content_hash": "c5479c25ac6d37856b4e18284dba89b1868b648802a9d7e080b7d428a86dfb7b",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_8bcc914f",
+      "label": "__implication_result_8bcc914f",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::alt_curvature_hidden,github:flat_earth::obs_no_visible_curvature)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_1f4e34d960aeef2e",
+        "owning_strategy_type": "support",
+        "prior": 0.05,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::curvature_science,github:flat_earth::obs_no_visible_curvature)",
+      "content_hash": "11eca6d1444a2e64fe8fa251138a0e4969d4c509f8bd139c8511a19796718b49",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_15a93387",
+      "label": "__equivalence_result_15a93387",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::curvature_science,github:flat_earth::obs_no_visible_curvature)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_5c7edf19963999e0",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::alt_curvature_hidden,github:flat_earth::obs_no_visible_curvature)",
+      "content_hash": "975d368dae5be56802b2b5d179fc0a1efb992b624d9bf034b294ce9a7883251f",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_de64daff",
+      "label": "__equivalence_result_de64daff",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::alt_curvature_hidden,github:flat_earth::obs_no_visible_curvature)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_5c7edf19963999e0",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::antarctica_science,github:flat_earth::obs_antarctica_restricted)",
+      "content_hash": "d8a0527b76783df9a4560ce032c7bd4b71dde490b94852ba90c534145cccf13c",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_f2d16d51",
+      "label": "__implication_result_f2d16d51",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::antarctica_science,github:flat_earth::obs_antarctica_restricted)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_996e270250a4daa7",
+        "owning_strategy_type": "support",
+        "prior": 0.9,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::alt_ice_wall,github:flat_earth::obs_antarctica_restricted)",
+      "content_hash": "4fa5871019011c03c32c547bee1378010adf4d67639b48f32ca798194bd9733e",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_0b98b4b6",
+      "label": "__implication_result_0b98b4b6",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::alt_ice_wall,github:flat_earth::obs_antarctica_restricted)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_356708235aa7a313",
+        "owning_strategy_type": "support",
+        "prior": 0.05,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::antarctica_science,github:flat_earth::obs_antarctica_restricted)",
+      "content_hash": "a5969a9e91a3a126d18a4241e805cbac336642c0a2b14b5a287fe1d880d266b6",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_3c0fdf87",
+      "label": "__equivalence_result_3c0fdf87",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::antarctica_science,github:flat_earth::obs_antarctica_restricted)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_d616311083c35e7f",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::alt_ice_wall,github:flat_earth::obs_antarctica_restricted)",
+      "content_hash": "7da20456e4841081e1a5881c55e04285f7fcbbc2b619e62091a504b8e2104862",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_ba567d36",
+      "label": "__equivalence_result_ba567d36",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::alt_ice_wall,github:flat_earth::obs_antarctica_restricted)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_d616311083c35e7f",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::ships_science,github:flat_earth::obs_ships_disappear)",
+      "content_hash": "fe1563baee31053c3b5018133a431591aca680ae5c8ee09c29e42e4373da6d5d",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_b5fba2a4",
+      "label": "__implication_result_b5fba2a4",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::ships_science,github:flat_earth::obs_ships_disappear)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_18d39a00291dc3a8",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::alt_ships_perspective,github:flat_earth::obs_ships_disappear)",
+      "content_hash": "e38778f25030942a8a6579691b42ba8e74a364bbb4a5403199ae63cd708fd1ac",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_8eb7d560",
+      "label": "__implication_result_8eb7d560",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::alt_ships_perspective,github:flat_earth::obs_ships_disappear)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_477d3cec17f6ed3b",
+        "owning_strategy_type": "support",
+        "prior": 0.1,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::ships_science,github:flat_earth::obs_ships_disappear)",
+      "content_hash": "d472e21b877b4c328d1165dd87f6e61402b110dfac7a6c7958077644b849b280",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_393bc0da",
+      "label": "__equivalence_result_393bc0da",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::ships_science,github:flat_earth::obs_ships_disappear)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_4a72e448438864b5",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::alt_ships_perspective,github:flat_earth::obs_ships_disappear)",
+      "content_hash": "242f7856b13d47f80815de644c13b336079af551fe9cc23631945bff25e01d3b",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_11f1c35d",
+      "label": "__equivalence_result_11f1c35d",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::alt_ships_perspective,github:flat_earth::obs_ships_disappear)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_4a72e448438864b5",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::space_photos_science,github:flat_earth::obs_space_photos)",
+      "content_hash": "626cd49902ca904cbc685cc8729d1f26370d767d9347bad14abd8738046fd564",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_ed17fc48",
+      "label": "__implication_result_ed17fc48",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::space_photos_science,github:flat_earth::obs_space_photos)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_24047df736695877",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::alt_photos_cgi,github:flat_earth::obs_space_photos)",
+      "content_hash": "1c9d328f65f099d6051ba4c6dc76221a6ac00fda20999d7dd7ef08e3abdcea1b",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_b9e76425",
+      "label": "__implication_result_b9e76425",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::alt_photos_cgi,github:flat_earth::obs_space_photos)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_d6925c2f6d39dd59",
+        "owning_strategy_type": "support",
+        "prior": 0.02,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::space_photos_science,github:flat_earth::obs_space_photos)",
+      "content_hash": "29cb3a92c84217b08a071966705e294aae3924cebf17e10c837f9a876fb5f942",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_07c7e695",
+      "label": "__equivalence_result_07c7e695",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::space_photos_science,github:flat_earth::obs_space_photos)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_d4267d9f2d41b497",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::alt_photos_cgi,github:flat_earth::obs_space_photos)",
+      "content_hash": "f55102ea40351233a8c6474a415e7f189387582a95def5c19f0f0247442457f2",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_d4c920d9",
+      "label": "__equivalence_result_d4c920d9",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::alt_photos_cgi,github:flat_earth::obs_space_photos)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_d4267d9f2d41b497",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "all_true(github:flat_earth::flat_horizon_science,github:flat_earth::water_level_science,github:flat_earth::curvature_science,github:flat_earth::antarctica_science,github:flat_earth::ships_science,github:flat_earth::space_photos_science)",
+      "content_hash": "7e5bf5affe8894a95894cb5178acfb2d102b20261942a384c5314cd4ed8445ff",
+      "exported": false,
+      "id": "github:flat_earth::__conjunction_result_7a0bfce5",
+      "label": "__conjunction_result_7a0bfce5",
+      "metadata": {
+        "canonical_name": "all_true(github:flat_earth::flat_horizon_science,github:flat_earth::water_level_science,github:flat_earth::curvature_science,github:flat_earth::antarctica_science,github:flat_earth::ships_science,github:flat_earth::space_photos_science)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "conjunction_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "conjunction_result",
+        "owning_strategy_id": "lcs_9b6e4730e1417473",
+        "owning_strategy_type": "support",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::__conjunction_result_7a0bfce5,github:flat_earth::all_claims_debunked)",
+      "content_hash": "d17932788e5e8457142db42102655592f0d4d989dcec4f41ac1ca5f9e8a9dd78",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_07537c66",
+      "label": "__implication_result_07537c66",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::__conjunction_result_7a0bfce5,github:flat_earth::all_claims_debunked)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_9b6e4730e1417473",
+        "owning_strategy_type": "support",
+        "prior": 0.9,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::all_claims_debunked,github:flat_earth::earth_is_sphere)",
+      "content_hash": "3e46c3b5da998d1ba1ee750e8d4af9d833ecd639f44510c25c9a42a64fcdf492",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_81373664",
+      "label": "__implication_result_81373664",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::all_claims_debunked,github:flat_earth::earth_is_sphere)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_73503a523b234996",
+        "owning_strategy_type": "support",
+        "prior": 0.85,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::eratosthenes_confirms_sphere,github:flat_earth::obs_eratosthenes)",
+      "content_hash": "649d207d40c3930bf4ef526d0dbd438804f107d2e9178500d28493bade8d71f2",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_b6d85849",
+      "label": "__implication_result_b6d85849",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::eratosthenes_confirms_sphere,github:flat_earth::obs_eratosthenes)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_77795174dbcf494a",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::alt_eratosthenes,github:flat_earth::obs_eratosthenes)",
+      "content_hash": "1bc60f00b1c7578d3a63960479eee47cf9c689dfd6c106db29dac710dd3787f1",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_b8b56a48",
+      "label": "__implication_result_b8b56a48",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::alt_eratosthenes,github:flat_earth::obs_eratosthenes)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_1234421d6fe15eec",
+        "owning_strategy_type": "support",
+        "prior": 0.1,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::eratosthenes_confirms_sphere,github:flat_earth::obs_eratosthenes)",
+      "content_hash": "e324774812c33949ac6cd17c9254b2ecd1e8cb1df30a7a8aa9b7c9248fb1273f",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_e3603f47",
+      "label": "__equivalence_result_e3603f47",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::eratosthenes_confirms_sphere,github:flat_earth::obs_eratosthenes)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_57e528a37bcb2a76",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::alt_eratosthenes,github:flat_earth::obs_eratosthenes)",
+      "content_hash": "8c2948149c11ef7b445387badfae42ab8a39ab647558c3f9b7381ed53fa43e7f",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_0e2bcfd0",
+      "label": "__equivalence_result_0e2bcfd0",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::alt_eratosthenes,github:flat_earth::obs_eratosthenes)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_57e528a37bcb2a76",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_stars_north)",
+      "content_hash": "041d00129ae34b269e318e58e6a77420224b9ddc9aebbfea76d30fc20f792bd8",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_8dc33967",
+      "label": "__implication_result_8dc33967",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_stars_north)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_fd8df711a1acd024",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_stars_south)",
+      "content_hash": "e66a7566a45bd3b9f5240b743a1b3cf9447dfcd9485f2256d2da19a6ddef3e47",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_967366a6",
+      "label": "__implication_result_967366a6",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_stars_south)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_63c2bb209027abb9",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_circumnavigation_sea)",
+      "content_hash": "9df53ca7c6527a9332fb32b755da6b440661fd7a1ba06b444a57ce34122b99d9",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_41771f6a",
+      "label": "__implication_result_41771f6a",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_circumnavigation_sea)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_4dd80c2a74d5bbf8",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_circumnavigation_air)",
+      "content_hash": "580e630a53f7baf1595f70ae1cee2e7b54c57cd656c69a575d19ec7998b96627",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_d12ec1f7",
+      "label": "__implication_result_d12ec1f7",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_circumnavigation_air)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_c26caa443bd85b27",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_circumnavigation_south)",
+      "content_hash": "2f8daac7e42c9f47ab5277ea211f8d0aacd91cf67643797e239aafaa631495de",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_f11a9399",
+      "label": "__implication_result_f11a9399",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_circumnavigation_south)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_9de694a1bd2a3982",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::lunar_eclipse_science,github:flat_earth::obs_lunar_eclipse)",
+      "content_hash": "20b591a395b910143ac644472df19ac489488078f6932b8c7f1c8e8a4e82cc2f",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_e4e2815d",
+      "label": "__implication_result_e4e2815d",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::lunar_eclipse_science,github:flat_earth::obs_lunar_eclipse)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_258b285d188f2767",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::alt_eclipse,github:flat_earth::obs_lunar_eclipse)",
+      "content_hash": "8840631779a1ea68264d02c136c986d97824d6c7942de255bdff1fb8060b0cb2",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_f8131915",
+      "label": "__implication_result_f8131915",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::alt_eclipse,github:flat_earth::obs_lunar_eclipse)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_9ca85dc96a0cc339",
+        "owning_strategy_type": "support",
+        "prior": 0.02,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::lunar_eclipse_science,github:flat_earth::obs_lunar_eclipse)",
+      "content_hash": "e0e427b6c265ac7ebba40b9ad96af4a42e4c9325974cbdcb0b106464bf3d84d5",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_6d73ba7f",
+      "label": "__equivalence_result_6d73ba7f",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::lunar_eclipse_science,github:flat_earth::obs_lunar_eclipse)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_d83486580e511601",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::alt_eclipse,github:flat_earth::obs_lunar_eclipse)",
+      "content_hash": "b3f1b29749600b9bdf0c9c40a6dd3b16e4fdc6104f78829d0c8ba026d87abbaa",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_7ec6b6b9",
+      "label": "__equivalence_result_7ec6b6b9",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::alt_eclipse,github:flat_earth::obs_lunar_eclipse)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_d83486580e511601",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_timezones)",
+      "content_hash": "02c52938c2727df60bd79b93d28269c0c3a0227e5277b86d66430e7d45c8c6fd",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_e7d1c706",
+      "label": "__implication_result_e7d1c706",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_timezones)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_190f030a1080085c",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_24h_sun)",
+      "content_hash": "5bcb62e72ec668638d38ed192591966a08ffded3783efe888cbdf3cbc87b354b",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_f4f2ab5e",
+      "label": "__implication_result_f4f2ab5e",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::earth_is_sphere,github:flat_earth::obs_24h_sun)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_3a30b57c4cb7ae1b",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::gps_science,github:flat_earth::obs_gps)",
+      "content_hash": "75cb5118d5947566b5fd4e890cd6576e9b44632ef5d3008a5f3282e3d5aae247",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_fe918730",
+      "label": "__implication_result_fe918730",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::gps_science,github:flat_earth::obs_gps)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_7aba6857b088453a",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::alt_gps_towers,github:flat_earth::obs_gps)",
+      "content_hash": "7977a21586c5c27fd9a5ef64824da8e926068e508f76137227b0eed5f6e2df39",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_9ef2a9ef",
+      "label": "__implication_result_9ef2a9ef",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::alt_gps_towers,github:flat_earth::obs_gps)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_21361574206c25e6",
+        "owning_strategy_type": "support",
+        "prior": 0.03,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::gps_science,github:flat_earth::obs_gps)",
+      "content_hash": "5aa9cbf18c66b3e1b855f07ca1501b911fec0c87af31427b60f3c28a5ea051ed",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_3a4bc899",
+      "label": "__equivalence_result_3a4bc899",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::gps_science,github:flat_earth::obs_gps)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_477b518d2d64adfd",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "matches(github:flat_earth::alt_gps_towers,github:flat_earth::obs_gps)",
+      "content_hash": "ed0fd6564044b2ac137f60905c41cb532f8034e4ffd2b8d83a0d4a2b96fcba58",
+      "exported": false,
+      "id": "github:flat_earth::__equivalence_result_5ce45c8c",
+      "label": "__equivalence_result_5ce45c8c",
+      "metadata": {
+        "canonical_name": "matches(github:flat_earth::alt_gps_towers,github:flat_earth::obs_gps)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "equivalence_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "equivalence_result",
+        "owning_strategy_id": "lcs_477b518d2d64adfd",
+        "owning_strategy_type": "compare",
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::obs_millions_involved,github:flat_earth::conspiracy_impossible)",
+      "content_hash": "6cad2ff21fc53275c8ee0f14ae950de69089327e7d2ced62cbbe8b5b43d5cee9",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_ed01303f",
+      "label": "__implication_result_ed01303f",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::obs_millions_involved,github:flat_earth::conspiracy_impossible)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_83e9a8a702d1cb08",
+        "owning_strategy_type": "support",
+        "prior": 0.95,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    },
+    {
+      "content": "implies(github:flat_earth::conspiracy_impossible,github:flat_earth::earth_is_sphere)",
+      "content_hash": "5ab695dab50550d312eeb9b2deea201b49020f7f466acf087de67be8e36627d6",
+      "exported": false,
+      "id": "github:flat_earth::__implication_result_480d3aef",
+      "label": "__implication_result_480d3aef",
+      "metadata": {
+        "canonical_name": "implies(github:flat_earth::conspiracy_impossible,github:flat_earth::earth_is_sphere)",
+        "generated": true,
+        "generated_kind": "helper_claim",
+        "helper_kind": "implication_result",
+        "helper_visibility": "formal_internal",
+        "intermediate_role": "implication_result",
+        "owning_strategy_id": "lcs_1a64446c3387705e",
+        "owning_strategy_type": "support",
+        "prior": 0.9,
+        "visibility": "formal_internal"
+      },
+      "parameters": [],
+      "type": "claim"
+    }
+  ],
+  "module_order": [
+    "motivation",
+    "conspiracy_claims",
+    "independent_evidence"
+  ],
+  "module_titles": {
+    "conspiracy_claims": "地平说的常见论据及其科学反驳。",
+    "independent_evidence": "支持地球是球体的独立证据。",
+    "motivation": "核心假说：地球是球体还是平面？"
+  },
+  "namespace": "github",
+  "operators": [
+    {
+      "conclusion": "github:flat_earth::sphere_xor_flat",
+      "operator": "complement",
+      "operator_id": "lco_b664ecae4b76c212",
+      "scope": "local",
+      "variables": [
+        "github:flat_earth::earth_is_sphere",
+        "github:flat_earth::earth_is_flat"
+      ]
+    }
+  ],
+  "package_name": "flat_earth",
+  "scope": "local",
+  "strategies": [
+    {
+      "conclusion": "github:flat_earth::obs_flat_horizon",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_29e91bbd",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::flat_horizon_science",
+              "github:flat_earth::obs_flat_horizon"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球形地球的几何计算预测地面5 km范围内曲率低于肉眼分辨率，与观察一致"
+      },
+      "premises": [
+        "github:flat_earth::flat_horizon_science"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_50ddac118b4da054",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_flat_horizon",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_8983c7a0",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::alt_horizon_flat",
+              "github:flat_earth::obs_flat_horizon"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.1,
+        "reason": "地平说认为平直地平线直接证明地球是平的"
+      },
+      "premises": [
+        "github:flat_earth::alt_horizon_flat"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_8196e63c0d7145ae",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_000",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_4726555c",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::flat_horizon_science",
+              "github:flat_earth::obs_flat_horizon"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_6c0c2247",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::alt_horizon_flat",
+              "github:flat_earth::obs_flat_horizon"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::_anon_000",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::__equivalence_result_6c0c2247",
+              "github:flat_earth::__equivalence_result_4726555c"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "compare",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "@flat_horizon_science 通过几何计算定量解释了为什么曲率不可见，且预测高空可见曲率（已被高空气球验证）。@alt_horizon_flat 无法解释高空气球照片中明显的曲率。"
+      },
+      "premises": [
+        "github:flat_earth::flat_horizon_science",
+        "github:flat_earth::alt_horizon_flat",
+        "github:flat_earth::obs_flat_horizon"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_0dc135c24ef00f7e",
+      "type": "compare"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_000",
+      "metadata": {
+        "reason": "球形地球模型完整解释了地平线平直现象，且预测了可验证的高空曲率"
+      },
+      "premises": [
+        "github:flat_earth::flat_horizon_science",
+        "github:flat_earth::alt_horizon_flat",
+        "github:flat_earth::obs_flat_horizon"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_51f4f874554e2d5f",
+      "sub_strategies": [
+        "lcs_50ddac118b4da054",
+        "lcs_8196e63c0d7145ae",
+        "lcs_0dc135c24ef00f7e"
+      ],
+      "type": "abduction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_water_level",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_ff158026",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::water_level_science",
+              "github:flat_earth::obs_water_level"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "万有引力使水面呈球面等势面，小尺度上表现为'平坦'"
+      },
+      "premises": [
+        "github:flat_earth::water_level_science"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_32f195bc823d0a9a",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_water_level",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_21bb9d07",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::alt_water_flat",
+              "github:flat_earth::obs_water_level"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.1,
+        "reason": "地平说认为水面平坦直接证明地表平坦"
+      },
+      "premises": [
+        "github:flat_earth::alt_water_flat"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_98784ef3afa34c6c",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_001",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_638d5293",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::water_level_science",
+              "github:flat_earth::obs_water_level"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_0e0d89c6",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::alt_water_flat",
+              "github:flat_earth::obs_water_level"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::_anon_001",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::__equivalence_result_0e0d89c6",
+              "github:flat_earth::__equivalence_result_638d5293"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "compare",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "@water_level_science 用万有引力和等势面理论解释了水的行为，且贝德福德水平实验在9.7 km距离上实测到7.4 m曲率偏差。@alt_water_flat 混淆了'水平'和'平面'。"
+      },
+      "premises": [
+        "github:flat_earth::water_level_science",
+        "github:flat_earth::alt_water_flat",
+        "github:flat_earth::obs_water_level"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_c8ca9e063c37e31e",
+      "type": "compare"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_001",
+      "metadata": {
+        "reason": "引力等势面理论完整解释了水的行为，且有实验验证"
+      },
+      "premises": [
+        "github:flat_earth::water_level_science",
+        "github:flat_earth::alt_water_flat",
+        "github:flat_earth::obs_water_level"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_5bfce38da9729c86",
+      "sub_strategies": [
+        "lcs_32f195bc823d0a9a",
+        "lcs_98784ef3afa34c6c",
+        "lcs_c8ca9e063c37e31e"
+      ],
+      "type": "abduction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_no_visible_curvature",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_99e31063",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::curvature_science",
+              "github:flat_earth::obs_no_visible_curvature"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球形地球模型定量预测飞机高度曲率仅0.2°，不可见"
+      },
+      "premises": [
+        "github:flat_earth::curvature_science"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_478f48ab0e024e06",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_no_visible_curvature",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_8bcc914f",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::alt_curvature_hidden",
+              "github:flat_earth::obs_no_visible_curvature"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.05,
+        "reason": "地平说认为所有高空曲率证据都是伪造的"
+      },
+      "premises": [
+        "github:flat_earth::alt_curvature_hidden"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_1f4e34d960aeef2e",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_002",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_15a93387",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::curvature_science",
+              "github:flat_earth::obs_no_visible_curvature"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_de64daff",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::alt_curvature_hidden",
+              "github:flat_earth::obs_no_visible_curvature"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::_anon_002",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::__equivalence_result_de64daff",
+              "github:flat_earth::__equivalence_result_15a93387"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "compare",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "@curvature_science 定量解释了不同高度的曲率可见度。@alt_curvature_hidden 无法解释非鱼眼镜头在高空同样显示曲率，也无法解释ISS 24/7实时直播中持续可见的球形地球。"
+      },
+      "premises": [
+        "github:flat_earth::curvature_science",
+        "github:flat_earth::alt_curvature_hidden",
+        "github:flat_earth::obs_no_visible_curvature"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_5c7edf19963999e0",
+      "type": "compare"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_002",
+      "metadata": {
+        "reason": "球形模型精确预测了曲率与海拔的关系，且被多独立来源验证"
+      },
+      "premises": [
+        "github:flat_earth::curvature_science",
+        "github:flat_earth::alt_curvature_hidden",
+        "github:flat_earth::obs_no_visible_curvature"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_21bb60f377f48bca",
+      "sub_strategies": [
+        "lcs_478f48ab0e024e06",
+        "lcs_1f4e34d960aeef2e",
+        "lcs_5c7edf19963999e0"
+      ],
+      "type": "abduction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_antarctica_restricted",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_f2d16d51",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::antarctica_science",
+              "github:flat_earth::obs_antarctica_restricted"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.9,
+        "reason": "南极条约和科考站数据解释了南极访问限制的真实原因"
+      },
+      "premises": [
+        "github:flat_earth::antarctica_science"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_996e270250a4daa7",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_antarctica_restricted",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_0b98b4b6",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::alt_ice_wall",
+              "github:flat_earth::obs_antarctica_restricted"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.05,
+        "reason": "地平说认为南极条约是掩盖冰墙的阴谋"
+      },
+      "premises": [
+        "github:flat_earth::alt_ice_wall"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_356708235aa7a313",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_003",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_3c0fdf87",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::antarctica_science",
+              "github:flat_earth::obs_antarctica_restricted"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_ba567d36",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::alt_ice_wall",
+              "github:flat_earth::obs_antarctica_restricted"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::_anon_003",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::__equivalence_result_ba567d36",
+              "github:flat_earth::__equivalence_result_3c0fdf87"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "compare",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "@antarctica_science 提供了完整的历史背景和数据：70个考察站、5,000名年均科研人员、100,000+年均游客。@alt_ice_wall 需要30个签约国全部参与阴谋，且10万+游客全部被骗。"
+      },
+      "premises": [
+        "github:flat_earth::antarctica_science",
+        "github:flat_earth::alt_ice_wall",
+        "github:flat_earth::obs_antarctica_restricted"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_d616311083c35e7f",
+      "type": "compare"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_003",
+      "metadata": {
+        "reason": "南极条约的环保目的有充分历史记录，南极可被正常访问"
+      },
+      "premises": [
+        "github:flat_earth::antarctica_science",
+        "github:flat_earth::alt_ice_wall",
+        "github:flat_earth::obs_antarctica_restricted"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_b5888b60f034acbe",
+      "sub_strategies": [
+        "lcs_996e270250a4daa7",
+        "lcs_356708235aa7a313",
+        "lcs_d616311083c35e7f"
+      ],
+      "type": "abduction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_ships_disappear",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_b5fba2a4",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::ships_science",
+              "github:flat_earth::obs_ships_disappear"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球面几何精确预测了船只从底部消失的现象"
+      },
+      "premises": [
+        "github:flat_earth::ships_science"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_18d39a00291dc3a8",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_ships_disappear",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_8eb7d560",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::alt_ships_perspective",
+              "github:flat_earth::obs_ships_disappear"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.1,
+        "reason": "地平说认为船只消失只是透视效果"
+      },
+      "premises": [
+        "github:flat_earth::alt_ships_perspective"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_477d3cec17f6ed3b",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_004",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_393bc0da",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::ships_science",
+              "github:flat_earth::obs_ships_disappear"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_11f1c35d",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::alt_ships_perspective",
+              "github:flat_earth::obs_ships_disappear"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::_anon_004",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::__equivalence_result_11f1c35d",
+              "github:flat_earth::__equivalence_result_393bc0da"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "compare",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "@ships_science 预测船只从底部先消失，与实际观察完全一致。@alt_ships_perspective 无法解释为什么总是底部先消失（透视效果应是整体等比缩小），也无法解释用望远镜放大后下部仍不可见。"
+      },
+      "premises": [
+        "github:flat_earth::ships_science",
+        "github:flat_earth::alt_ships_perspective",
+        "github:flat_earth::obs_ships_disappear"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_4a72e448438864b5",
+      "type": "compare"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_004",
+      "metadata": {
+        "reason": "底部先消失是球面遮挡的独特预测，透视效果无法产生此现象"
+      },
+      "premises": [
+        "github:flat_earth::ships_science",
+        "github:flat_earth::alt_ships_perspective",
+        "github:flat_earth::obs_ships_disappear"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_93ca994f6337f20a",
+      "sub_strategies": [
+        "lcs_18d39a00291dc3a8",
+        "lcs_477d3cec17f6ed3b",
+        "lcs_4a72e448438864b5"
+      ],
+      "type": "abduction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_space_photos",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_ed17fc48",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::space_photos_science",
+              "github:flat_earth::obs_space_photos"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "多国独立航天机构和业余爱好者提供了一致的球形地球照片"
+      },
+      "premises": [
+        "github:flat_earth::space_photos_science"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_24047df736695877",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_space_photos",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_b9e76425",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::alt_photos_cgi",
+              "github:flat_earth::obs_space_photos"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.02,
+        "reason": "地平说认为所有太空照片都是CGI造假"
+      },
+      "premises": [
+        "github:flat_earth::alt_photos_cgi"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_d6925c2f6d39dd59",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_005",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_07c7e695",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::space_photos_science",
+              "github:flat_earth::obs_space_photos"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_d4c920d9",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::alt_photos_cgi",
+              "github:flat_earth::obs_space_photos"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::_anon_005",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::__equivalence_result_d4c920d9",
+              "github:flat_earth::__equivalence_result_07c7e695"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "compare",
+        "generated_formal_expr": true,
+        "prior": 0.98,
+        "reason": "@space_photos_science 指出球形地球照片来自政治上独立甚至对立的多个国家，且业余无线电爱好者可独立接收卫星信号验证。@alt_photos_cgi 需要假设所有航天国家（包括冷战对手）全部造假。"
+      },
+      "premises": [
+        "github:flat_earth::space_photos_science",
+        "github:flat_earth::alt_photos_cgi",
+        "github:flat_earth::obs_space_photos"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_d4267d9f2d41b497",
+      "type": "compare"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_005",
+      "metadata": {
+        "reason": "多国独立来源和业余验证排除了全球性CGI造假的可能"
+      },
+      "premises": [
+        "github:flat_earth::space_photos_science",
+        "github:flat_earth::alt_photos_cgi",
+        "github:flat_earth::obs_space_photos"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_300e26e70ae321a2",
+      "sub_strategies": [
+        "lcs_24047df736695877",
+        "lcs_d6925c2f6d39dd59",
+        "lcs_d4267d9f2d41b497"
+      ],
+      "type": "abduction"
+    },
+    {
+      "conclusion": "github:flat_earth::all_claims_debunked",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__conjunction_result_7a0bfce5",
+            "operator": "conjunction",
+            "variables": [
+              "github:flat_earth::flat_horizon_science",
+              "github:flat_earth::water_level_science",
+              "github:flat_earth::curvature_science",
+              "github:flat_earth::antarctica_science",
+              "github:flat_earth::ships_science",
+              "github:flat_earth::space_photos_science"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::__implication_result_07537c66",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::__conjunction_result_7a0bfce5",
+              "github:flat_earth::all_claims_debunked"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.9,
+        "reason": "六条地平说论据分别被独立的科学解释所驳斥：@flat_horizon_science（几何计算）、@water_level_science（万有引力）、@curvature_science（高度与曲率关系）、@antarctica_science（南极条约与考察站数据）、@ships_science（球面遮挡）、@space_photos_science（多国独立卫星照片）。"
+      },
+      "premises": [
+        "github:flat_earth::flat_horizon_science",
+        "github:flat_earth::water_level_science",
+        "github:flat_earth::curvature_science",
+        "github:flat_earth::antarctica_science",
+        "github:flat_earth::ships_science",
+        "github:flat_earth::space_photos_science"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_9b6e4730e1417473",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::earth_is_sphere",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_81373664",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::all_claims_debunked",
+              "github:flat_earth::earth_is_sphere"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.85,
+        "reason": "如果@all_claims_debunked成立——即地平说的所有'证据'都有自然科学解释——那么地平说就丧失了全部的证据支撑，进一步支持地球是球体的结论。"
+      },
+      "premises": [
+        "github:flat_earth::all_claims_debunked"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_73503a523b234996",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_eratosthenes",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_b6d85849",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::eratosthenes_confirms_sphere",
+              "github:flat_earth::obs_eratosthenes"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球形地球+远距离太阳模型预测的周长与实测一致"
+      },
+      "premises": [
+        "github:flat_earth::eratosthenes_confirms_sphere"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_77795174dbcf494a",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_eratosthenes",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_b8b56a48",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::alt_eratosthenes",
+              "github:flat_earth::obs_eratosthenes"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.1,
+        "reason": "近距离太阳模型可以解释角度差但有其他矛盾"
+      },
+      "premises": [
+        "github:flat_earth::alt_eratosthenes"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_1234421d6fe15eec",
+      "type": "support"
+    },
+    {
+      "background": [
+        "github:flat_earth::eratosthenes_background"
+      ],
+      "conclusion": "github:flat_earth::_anon_006",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_e3603f47",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::eratosthenes_confirms_sphere",
+              "github:flat_earth::obs_eratosthenes"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_0e2bcfd0",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::alt_eratosthenes",
+              "github:flat_earth::obs_eratosthenes"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::_anon_006",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::__equivalence_result_0e2bcfd0",
+              "github:flat_earth::__equivalence_result_e3603f47"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "compare",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "@eratosthenes_confirms_sphere 计算结果与现代精确测量完美吻合。@alt_eratosthenes 假设太阳距地面约5,000 km，但此模型无法解释日落时太阳沉入地平线以下（近距离太阳只会越来越远变小）。"
+      },
+      "premises": [
+        "github:flat_earth::eratosthenes_confirms_sphere",
+        "github:flat_earth::alt_eratosthenes",
+        "github:flat_earth::obs_eratosthenes"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_57e528a37bcb2a76",
+      "type": "compare"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_006",
+      "metadata": {
+        "reason": "球形地球模型解释力远优于近距离太阳模型"
+      },
+      "premises": [
+        "github:flat_earth::eratosthenes_confirms_sphere",
+        "github:flat_earth::alt_eratosthenes",
+        "github:flat_earth::obs_eratosthenes"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_63b30fa99c7b2984",
+      "sub_strategies": [
+        "lcs_77795174dbcf494a",
+        "lcs_1234421d6fe15eec",
+        "lcs_57e528a37bcb2a76"
+      ],
+      "type": "abduction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_stars_north",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_8dc33967",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::earth_is_sphere",
+              "github:flat_earth::obs_stars_north"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球形地球自转轴指向北极星，仰角随纬度变化是球面几何的直接推论"
+      },
+      "premises": [
+        "github:flat_earth::earth_is_sphere"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_fd8df711a1acd024",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_stars_south",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_967366a6",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::earth_is_sphere",
+              "github:flat_earth::obs_stars_south"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球形地球在南半球产生独立的南天极旋转中心"
+      },
+      "premises": [
+        "github:flat_earth::earth_is_sphere"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_63c2bb209027abb9",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::earth_is_sphere",
+      "metadata": {
+        "reason": "南北半球独立的星空旋转中心是球形地球的独特预测，穹顶模型无法解释南天极"
+      },
+      "premises": [
+        "github:flat_earth::obs_stars_north",
+        "github:flat_earth::obs_stars_south"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_257c60fb8aac0337",
+      "sub_strategies": [
+        "lcs_fd8df711a1acd024",
+        "lcs_63c2bb209027abb9"
+      ],
+      "type": "induction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_circumnavigation_sea",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_41771f6a",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::earth_is_sphere",
+              "github:flat_earth::obs_circumnavigation_sea"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球形地球模型预测环球距离约40,000 km，与500年航海实践一致"
+      },
+      "premises": [
+        "github:flat_earth::earth_is_sphere"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_4dd80c2a74d5bbf8",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_circumnavigation_air",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_d12ec1f7",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::earth_is_sphere",
+              "github:flat_earth::obs_circumnavigation_air"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球形地球预测悉尼-圣地亚哥约11,300 km，与航班数据吻合"
+      },
+      "premises": [
+        "github:flat_earth::earth_is_sphere"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_c26caa443bd85b27",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::earth_is_sphere",
+      "metadata": {
+        "reason": "海上和空中环球旅行的距离数据一致支持球形地球"
+      },
+      "premises": [
+        "github:flat_earth::obs_circumnavigation_sea",
+        "github:flat_earth::obs_circumnavigation_air"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_01294ef00068af24",
+      "sub_strategies": [
+        "lcs_4dd80c2a74d5bbf8",
+        "lcs_c26caa443bd85b27"
+      ],
+      "type": "induction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_circumnavigation_south",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_f11a9399",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::earth_is_sphere",
+              "github:flat_earth::obs_circumnavigation_south"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球形地球预测南纬60°环绕约24,000 km，与实际航程吻合"
+      },
+      "premises": [
+        "github:flat_earth::earth_is_sphere"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_9de694a1bd2a3982",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::earth_is_sphere",
+      "metadata": {
+        "reason": "三条独立的环球旅行距离数据均与球形地球模型精确吻合"
+      },
+      "premises": [
+        "github:flat_earth::obs_circumnavigation_sea",
+        "github:flat_earth::obs_circumnavigation_air",
+        "github:flat_earth::obs_circumnavigation_south"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_297bf13e4bb88d62",
+      "sub_strategies": [
+        "lcs_01294ef00068af24",
+        "lcs_9de694a1bd2a3982"
+      ],
+      "type": "induction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_lunar_eclipse",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_e4e2815d",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::lunar_eclipse_science",
+              "github:flat_earth::obs_lunar_eclipse"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球体始终投射圆形阴影，与数千次月食观测完全一致"
+      },
+      "premises": [
+        "github:flat_earth::lunar_eclipse_science"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_258b285d188f2767",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_lunar_eclipse",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_f8131915",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::alt_eclipse",
+              "github:flat_earth::obs_lunar_eclipse"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.02,
+        "reason": "假设不可见天体造成月食"
+      },
+      "premises": [
+        "github:flat_earth::alt_eclipse"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_9ca85dc96a0cc339",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_007",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_6d73ba7f",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::lunar_eclipse_science",
+              "github:flat_earth::obs_lunar_eclipse"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_7ec6b6b9",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::alt_eclipse",
+              "github:flat_earth::obs_lunar_eclipse"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::_anon_007",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::__equivalence_result_7ec6b6b9",
+              "github:flat_earth::__equivalence_result_6d73ba7f"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "compare",
+        "generated_formal_expr": true,
+        "prior": 0.98,
+        "reason": "@lunar_eclipse_science 用简单几何学解释了圆形阴影，数千次观测无例外。@alt_eclipse 假设从未被独立观测到的'反月'天体，违反可证伪性原则。"
+      },
+      "premises": [
+        "github:flat_earth::lunar_eclipse_science",
+        "github:flat_earth::alt_eclipse",
+        "github:flat_earth::obs_lunar_eclipse"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_d83486580e511601",
+      "type": "compare"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_007",
+      "metadata": {
+        "reason": "球形地球阴影解释有数千次观测支持，反月假说无任何独立证据"
+      },
+      "premises": [
+        "github:flat_earth::lunar_eclipse_science",
+        "github:flat_earth::alt_eclipse",
+        "github:flat_earth::obs_lunar_eclipse"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_46091ae64a2bf4b8",
+      "sub_strategies": [
+        "lcs_258b285d188f2767",
+        "lcs_9ca85dc96a0cc339",
+        "lcs_d83486580e511601"
+      ],
+      "type": "abduction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_timezones",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_e7d1c706",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::earth_is_sphere",
+              "github:flat_earth::obs_timezones"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球形地球自转导致不同经度依次面向太阳，产生时区差异"
+      },
+      "premises": [
+        "github:flat_earth::earth_is_sphere"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_190f030a1080085c",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_24h_sun",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_f4f2ab5e",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::earth_is_sphere",
+              "github:flat_earth::obs_24h_sun"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "球形地球自转轴23.5°倾斜精确预测了极昼极夜现象"
+      },
+      "premises": [
+        "github:flat_earth::earth_is_sphere"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_3a30b57c4cb7ae1b",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::earth_is_sphere",
+      "metadata": {
+        "reason": "时区分布和极昼极夜现象均与自转球体模型精确吻合"
+      },
+      "premises": [
+        "github:flat_earth::obs_timezones",
+        "github:flat_earth::obs_24h_sun"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_be84f9a29f168c78",
+      "sub_strategies": [
+        "lcs_190f030a1080085c",
+        "lcs_3a30b57c4cb7ae1b"
+      ],
+      "type": "induction"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_gps",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_fe918730",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::gps_science",
+              "github:flat_earth::obs_gps"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "椭球体模型精确预测卫星轨道，4个独立系统验证了模型正确性"
+      },
+      "premises": [
+        "github:flat_earth::gps_science"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_7aba6857b088453a",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::obs_gps",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_9ef2a9ef",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::alt_gps_towers",
+              "github:flat_earth::obs_gps"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.03,
+        "reason": "地平说认为GPS靠地面基站而非卫星"
+      },
+      "premises": [
+        "github:flat_earth::alt_gps_towers"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_21361574206c25e6",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_008",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_3a4bc899",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::gps_science",
+              "github:flat_earth::obs_gps"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::__equivalence_result_5ce45c8c",
+            "operator": "equivalence",
+            "variables": [
+              "github:flat_earth::alt_gps_towers",
+              "github:flat_earth::obs_gps"
+            ]
+          },
+          {
+            "conclusion": "github:flat_earth::_anon_008",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::__equivalence_result_5ce45c8c",
+              "github:flat_earth::__equivalence_result_3a4bc899"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "compare",
+        "generated_formal_expr": true,
+        "prior": 0.97,
+        "reason": "@gps_science 解释了4个独立系统如何依赖椭球体模型精确运行。@alt_gps_towers 无法解释远洋、极地等无基站区域GPS仍然工作，也无法解释业余爱好者可追踪到天空中移动的GPS卫星信号。"
+      },
+      "premises": [
+        "github:flat_earth::gps_science",
+        "github:flat_earth::alt_gps_towers",
+        "github:flat_earth::obs_gps"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_477b518d2d64adfd",
+      "type": "compare"
+    },
+    {
+      "conclusion": "github:flat_earth::_anon_008",
+      "metadata": {
+        "reason": "4个独立卫星导航系统的米级精度验证了椭球体地球模型"
+      },
+      "premises": [
+        "github:flat_earth::gps_science",
+        "github:flat_earth::alt_gps_towers",
+        "github:flat_earth::obs_gps"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_fc357c3b6a413d94",
+      "sub_strategies": [
+        "lcs_7aba6857b088453a",
+        "lcs_21361574206c25e6",
+        "lcs_477b518d2d64adfd"
+      ],
+      "type": "abduction"
+    },
+    {
+      "conclusion": "github:flat_earth::conspiracy_impossible",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_ed01303f",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::obs_millions_involved",
+              "github:flat_earth::conspiracy_impossible"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.95,
+        "reason": "根据@obs_millions_involved 的规模分析和Grimes的统计模型，维持一个涉及数百万人、横跨70+国家、持续2,500年的阴谋在数学上的概率趋近于零。"
+      },
+      "premises": [
+        "github:flat_earth::obs_millions_involved"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_83e9a8a702d1cb08",
+      "type": "support"
+    },
+    {
+      "conclusion": "github:flat_earth::earth_is_sphere",
+      "formal_expr": {
+        "operators": [
+          {
+            "conclusion": "github:flat_earth::__implication_result_480d3aef",
+            "operator": "implication",
+            "variables": [
+              "github:flat_earth::conspiracy_impossible",
+              "github:flat_earth::earth_is_sphere"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "formalization_template": "support",
+        "generated_formal_expr": true,
+        "prior": 0.9,
+        "reason": "如果@conspiracy_impossible 成立——即球形地球阴谋在统计上不可能维持——那么球形地球不是一个阴谋，而是真实的。"
+      },
+      "premises": [
+        "github:flat_earth::conspiracy_impossible"
+      ],
+      "scope": "local",
+      "strategy_id": "lcs_1a64446c3387705e",
+      "type": "support"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "exports": [
+    {
+      "content": "地球是一个以北极为中心的平坦圆盘，南极洲是环绕圆盘边缘的冰墙。太阳和月亮是距地面约5,000 km的小型天体，在平面上方做圆周运动。所有太空照片都是伪造的，全球航天机构和科学界共同参与了欺骗。",
+      "content_hash": "ad769ffa7ac9c6745db8c33b23e9183f7f930a3d808ac9e1871c363cc234307d",
+      "label": "earth_is_flat",
+      "qid": "github:flat_earth::earth_is_flat",
+      "type": "claim"
+    },
+    {
+      "content": "地球是一个略扁的椭球体，赤道周长约40,075 km，从太空观测呈球形。这一结论得到了天文学、物理学、大地测量学、航天工程等多学科独立证据的支持，且被全球所有国家的航天机构和科学院所认可。",
+      "content_hash": "79726c93ad9ba229476c433869d5f646dd28e88f5ebfc161a20c1f5c5601b123",
+      "label": "earth_is_sphere",
+      "qid": "github:flat_earth::earth_is_sphere",
+      "type": "claim"
+    }
+  ],
+  "ir_hash": "sha256:c766699fa50e8010f99015220bcc597b3acc7946e96c8a5c177b908f56d3c240",
+  "manifest_schema_version": 1,
+  "package": "flat-earth",
+  "version": "0.1.0"
+}
